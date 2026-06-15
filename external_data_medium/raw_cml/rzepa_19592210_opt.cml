@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<molecule id="hydroxycarbene6-228.868548-2-3.log" xmlns="http://www.xml-cml.org/schema">
+ <atomArray>
+  <atom id="a1" elementType="C" hydrogenCount="1" x3="-1.033166" y3="0.455455" z3="0.279019"/>
+  <atom id="a2" elementType="H" hydrogenCount="0" x3="0.308188" y3="0.504045" z3="-0.264981"/>
+  <atom id="a3" elementType="O" hydrogenCount="1" x3="1.425175" y3="0.354496" z3="-0.480081"/>
+  <atom id="a4" elementType="O" hydrogenCount="1" x3="-1.963103" y3="-0.347108" z3="-0.113402"/>
+  <atom id="a5" elementType="H" hydrogenCount="0" x3="-1.629634" y3="-0.923792" z3="-0.819402"/>
+  <atom id="a6" elementType="H" hydrogenCount="0" x3="-1.462951" y3="1.078901" z3="1.073917"/>
+  <atom id="a7" elementType="C" hydrogenCount="1" x3="1.742075" y3="-0.462225" z3="0.458074"/>
+  <atom id="a8" elementType="H" hydrogenCount="0" x3="2.834370" y3="-0.677638" z3="0.335775"/>
+ </atomArray>
+ <bondArray>
+  <bond atomRefs2="a5 a4" order="1"/>
+  <bond atomRefs2="a3 a2" order="1"/>
+  <bond atomRefs2="a3 a7" order="1"/>
+  <bond atomRefs2="a4 a1" order="1"/>
+  <bond atomRefs2="a1 a6" order="1"/>
+  <bond atomRefs2="a8 a7" order="1"/>
+ </bondArray>
+</molecule>

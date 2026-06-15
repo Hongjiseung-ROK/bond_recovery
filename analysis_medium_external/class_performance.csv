@@ -1,0 +1,6 @@
+molecule_class,n,PASS_FULL,PASS_ASSUMPTION,PARTIAL,FAIL
+aromatic,7,4,3,0,0
+charged,1,0,0,0,1
+heteroatom-rich,10,6,0,0,4
+neutral closed-shell,5,5,0,0,0
+unsaturated,2,2,0,0,0

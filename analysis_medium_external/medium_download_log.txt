@@ -1,0 +1,20 @@
+=== clone cclib-data (shallow) ===
+Cloning into 'external_data_medium/raw_other/cclib-data'...
+Updating files:  68% (583/850)Updating files:  69% (587/850)Updating files:  70% (595/850)Updating files:  71% (604/850)Updating files:  72% (612/850)Updating files:  73% (621/850)Updating files:  74% (629/850)Updating files:  75% (638/850)Updating files:  76% (646/850)Updating files:  77% (655/850)Updating files:  78% (663/850)Updating files:  79% (672/850)Updating files:  80% (680/850)Updating files:  81% (689/850)Updating files:  82% (697/850)Updating files:  83% (706/850)Updating files:  84% (714/850)Updating files:  85% (723/850)Updating files:  86% (731/850)Updating files:  87% (740/850)Updating files:  88% (748/850)Updating files:  89% (757/850)Updating files:  90% (765/850)Updating files:  91% (774/850)Updating files:  92% (782/850)Updating files:  93% (791/850)Updating files:  94% (799/850)Updating files:  95% (808/850)Updating files:  96% (816/850)Updating files:  97% (825/850)Updating files:  98% (833/850)Updating files:  99% (842/850)Updating files: 100% (850/850)Updating files: 100% (850/850), done.
+OK
+=== all fchk/fch in cclib-data ===
+external_data_medium/raw_other/cclib-data/FChk/Gaussian09/dvb_gopt_qchem_unconverged.fchk
+external_data_medium/raw_other/cclib-data/FChk/Gaussian09/dvb_gopt_qchem.fchk
+external_data_medium/raw_other/cclib-data/FChk/Gaussian16/dvb_gopt_qchem_unconverged.fchk
+external_data_medium/raw_other/cclib-data/FChk/Gaussian16/dvb_gopt_qchem.fchk
+external_data_medium/raw_other/cclib-data/FChk/QChem5.3/dvb_sp_unconverged.in.fchk
+external_data_medium/raw_other/cclib-data/FChk/QChem5.3/dvb_gopt_unconverged.in.fchk
+external_data_medium/raw_other/cclib-data/FChk/Gaussian03/dvb_gopt_qchem_unconverged.fchk
+external_data_medium/raw_other/cclib-data/FChk/Gaussian03/dvb_gopt_qchem.fchk
+id=19510269 fchk_http=200 (423280B) cml_http=200
+id=19592210 fchk_http=200 (1430540B) cml_http=200
+id=19514942 fchk_http=200 (1442464B) cml_http=200
+id=19513560 fchk_http=200 (1984832B) cml_http=200
+id=20048028 fchk_http=200 (3657299B) cml_http=200
+id=19440338 fchk_http=200 (4690552B) cml_http=200
+id=19448372 fchk_http=200 (5913902B) cml_http=200

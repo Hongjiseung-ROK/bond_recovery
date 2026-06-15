@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<molecule id="hydroxycarbene-2.log" xmlns="http://www.xml-cml.org/schema">
+ <atomArray>
+  <atom id="a1" elementType="C" hydrogenCount="1" x3="0.010925" y3="0.733476" z3="0.000000"/>
+  <atom id="a2" elementType="O" hydrogenCount="1" x3="0.010925" y3="-0.562203" z3="0.000000"/>
+  <atom id="a3" elementType="H" hydrogenCount="0" x3="0.917752" y3="-0.890629" z3="0.000000"/>
+  <atom id="a4" elementType="H" hydrogenCount="0" x3="-1.070699" y3="0.987401" z3="0.000000"/>
+ </atomArray>
+ <bondArray>
+  <bond atomRefs2="a1 a2" order="1"/>
+  <bond atomRefs2="a1 a4" order="1"/>
+  <bond atomRefs2="a2 a3" order="1"/>
+ </bondArray>
+</molecule>

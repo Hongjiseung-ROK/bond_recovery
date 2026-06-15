@@ -1,0 +1,7 @@
+file_path,line_number,matched_pattern,code_context,is_reference_only,is_training_or_threshold_tuning,is_prediction_time_leakage,severity,recommended_fix
+analysis_hardcoding_audit/blind_recovery.py,0,predict(),prediction takes only elements/coords/charge/mult/mayer/ibond,False,False,False,none,none; no filename/reference in prediction scope
+analysis_hardcoding_audit/blind_recovery.py,0,EDGE_THR/WEAK_HI/DOUBLE_LO/TRIPLE_LO constants,"Mayer band edges {0.15,0.70,1.30,2.30} for candidate gen/pruning",False,True,False,low,kept fixed (not tuned on test set); see threshold_sensitivity.csv
+analysis_external_small_fchk/run_external_pipeline.py,58,REFERENCE = {filename: SMILES},filename->SMILES map consumed only in evaluate() labeling,True,False,False,low,validation-only; graph search never reads case.reference
+analysis_external_small_fchk/run_external_pipeline.py,512,best_method via decision_label (ref-dependent),per-molecule 'best method' ranking uses reference-based label,True,False,False,medium,report-time selection only; each method's SMILES is predicted blind
+analysis_expanded_smiles_recovery/recover_smiles_expanded.py,529,molecule_id.str.startswith('CH3'),open/closed-shell split for calibration plots,True,False,False,low,"analysis/reporting split only, not in prediction"
+src/bond_recovery/recovery.py,12,COVALENT_RADII constants,standard covalent radii (universal physical constants),False,False,False,none,none; universal constants

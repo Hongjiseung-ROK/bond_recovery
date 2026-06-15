@@ -1,0 +1,23 @@
+molecule_id,predicted_smiles,reference_smiles,reference_source,exact_match,graph_match,final_label,final_reason
+avogadro_methane_gaussian,C,C,unambiguous_name,True,True,PASS_FULL,matches_reference
+cclib_Gaussian03_dvb,C=Cc1ccc(C=C)cc1,,no_reference (e.g. dvb isomer ambiguous),,,PASS_ASSUMPTION,self_consistent_no_reference;no_reference
+cclib_Gaussian09_dvb,C=Cc1ccc(C=C)cc1,,no_reference (e.g. dvb isomer ambiguous),,,PASS_ASSUMPTION,self_consistent_no_reference;no_reference
+cclib_Gaussian16_dvb,C=Cc1ccc(C=C)cc1,,no_reference (e.g. dvb isomer ambiguous),,,PASS_ASSUMPTION,self_consistent_no_reference;no_reference
+pyxdh_H2O2_B3LYP_freq,OO,OO,unambiguous_name,True,True,PASS_FULL,matches_reference
+pyxdh_H2O2_HF_freq,OO,OO,unambiguous_name,True,True,PASS_FULL,matches_reference
+quickff_H2_gaussian,[H][H],[H][H],unambiguous_name,True,True,PASS_FULL,matches_reference
+quickff_ammonia_gaussian,N,N,unambiguous_name,True,True,PASS_FULL,matches_reference
+quickff_benzene_gaussian,c1ccccc1,c1ccccc1,unambiguous_name,True,True,PASS_FULL,matches_reference
+quickff_ethane_gaussian,CC,CC,unambiguous_name,True,True,PASS_FULL,matches_reference
+quickff_ethanol_gaussian,CCO,CCO,unambiguous_name,True,True,PASS_FULL,matches_reference
+quickff_ethene_gaussian,C=C,C=C,unambiguous_name,True,True,PASS_FULL,matches_reference
+quickff_methane_gaussian,C,C,unambiguous_name,True,True,PASS_FULL,matches_reference
+quickff_water_gaussian,O,O,unambiguous_name,True,True,PASS_FULL,matches_reference
+rzepa_19440338_checkpoint,,SSSSSSSS,opt.cml,,,FAIL,reference_mismatch
+rzepa_19448372_checkpoint,s1ssssssss1,s1ssssssss1,opt.cml,True,True,PASS_FULL,matches_reference
+rzepa_19510269_checkpoint,,CO,opt.cml,,,FAIL,reference_mismatch
+rzepa_19513560_checkpoint,,OCF.OCF,opt.cml,,,FAIL,reference_mismatch
+rzepa_19514942_checkpoint,C=CC=O,C=CC=O,opt.cml,True,True,PASS_FULL,matches_reference
+rzepa_19592210_checkpoint,,CO.CO,opt.cml,,,FAIL,reference_mismatch
+rzepa_20048028_checkpoint,s1ssssss1,s1ssssss1,opt.cml,True,True,PASS_FULL,matches_reference
+rzepa_20538194_checkpoint,CC12C(=O)CON1C=C2c1ccccc1,CC12C(=O)CON1C=C2c1ccccc1,opt.cml,True,True,PASS_FULL,matches_reference

@@ -78,9 +78,28 @@ into chemically valid **SMILES**, and search for the best method to do so.
   reference. Confirms IBond/RBond is builder-dependent (it misses the ethene C=C)
   and that a single Mayer threshold cannot assign formal bond orders.
 
+- [`analysis_hardcoding_audit/`](analysis_hardcoding_audit/hardcoding_audit_report.md) —
+  strict audit of whether the recovery is genuine or leakage/hardcoding. A
+  reference-free, filename-free predictor (`blind_recovery.py`) is **invariant to
+  atom ordering (30/30) and filenames (30/30)**, uses references **only for
+  validation**, and is **robust across candidate thresholds 0.05–0.50** (not a
+  hidden single threshold). Ablations show **Mayer is the load-bearing component**;
+  IBond/RBond and geometry are dispensable.
+- [`analysis_medium_external/`](analysis_medium_external/medium_external_validation_report.md) —
+  medium-scale blinded validation on 22 diverse external molecules (organics,
+  aromatics, vinyls, carbenes, sulfur clusters, a charged S8²⁻ anion, transition
+  states from Zenodo/cclib-data). The hybrid reaches **ref-match 1.00 with zero
+  false positives** — it either recovers the molecule or **honestly FAILs**
+  (carbenes, charged cluster), versus 0.79 for rdDetermineBonds and 0.61 for a
+  single Mayer threshold.
+
 The open-shell **Mayer factor-of-2 convention bug is now fixed** in
 `src/bond_recovery/recovery.py` (standard `B = Σ[(DS)(DS)+(PˢS)(PˢS)]`), and
 `fchk.py` now parses IBond **with RBond bond orders** via `connectivity_orders()`.
+
+**Method status:** the recovery is a genuine, identity-free, Mayer-evidence-driven
+constrained graph search, validated as general within the main-group organic
+domain (failure classes: carbenes, hypervalent/charged clusters, metals).
 
 Key conclusion: **no single Mayer threshold is sufficient** — a stretched real
 bond (corrected Mayer ≈0.18) and a weak non-bond (≈0.12) overlap in magnitude, so

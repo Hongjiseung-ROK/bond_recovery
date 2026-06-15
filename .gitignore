@@ -17,3 +17,8 @@ outputs/*
 external_data/raw_other/QuickFF/
 external_data/raw_fchk/rzepa_20538194_checkpoint.fchk
 external_outputs/
+
+# Medium external set: bulky FChk (~35 MB) and the cclib-data clone are
+# re-downloadable from medium_sources_manifest.csv; keep CML refs + analysis.
+external_data_medium/raw_fchk/
+external_data_medium/raw_other/

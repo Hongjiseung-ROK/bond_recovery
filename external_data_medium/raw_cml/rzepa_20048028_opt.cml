@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<molecule id="S7-11-2.log" xmlns="http://www.xml-cml.org/schema">
+ <atomArray>
+  <atom id="a1" elementType="S" hydrogenCount="0" x3="-0.771647" y3="0.686760" z3="-1.844477"/>
+  <atom id="a2" elementType="S" hydrogenCount="0" x3="0.058144" y3="1.880286" z3="-0.346795"/>
+  <atom id="a3" elementType="S" hydrogenCount="0" x3="0.591756" y3="-0.817417" z3="-2.024706"/>
+  <atom id="a4" elementType="S" hydrogenCount="0" x3="0.287101" y3="-2.048748" z3="-0.429491"/>
+  <atom id="a5" elementType="S" hydrogenCount="0" x3="1.173935" y3="-0.992873" z3="1.136932"/>
+  <atom id="a6" elementType="S" hydrogenCount="0" x3="-1.025244" y3="1.557275" z3="1.281953"/>
+  <atom id="a7" elementType="S" hydrogenCount="0" x3="-0.314045" y3="-0.265284" z3="2.226584"/>
+ </atomArray>
+ <bondArray>
+  <bond atomRefs2="a3 a1" order="1"/>
+  <bond atomRefs2="a3 a4" order="1"/>
+  <bond atomRefs2="a1 a2" order="1"/>
+  <bond atomRefs2="a4 a5" order="1"/>
+  <bond atomRefs2="a2 a6" order="1"/>
+  <bond atomRefs2="a5 a7" order="1"/>
+  <bond atomRefs2="a6 a7" order="1"/>
+ </bondArray>
+</molecule>

@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<molecule id="S8.log" formalCharge="-2" xmlns="http://www.xml-cml.org/schema">
+ <atomArray>
+  <atom id="a1" elementType="S" hydrogenCount="0" x3="-0.000035" y3="4.591967" z3="-0.856660"/>
+  <atom id="a2" elementType="S" hydrogenCount="0" x3="0.711725" y3="3.273751" z3="0.515433"/>
+  <atom id="a3" elementType="S" hydrogenCount="0" x3="-0.711725" y3="1.884150" z3="0.968243"/>
+  <atom id="a4" elementType="S" hydrogenCount="0" x3="-0.855161" y3="0.557846" z3="-0.627017"/>
+  <atom id="a5" elementType="S" hydrogenCount="0" x3="0.000035" y3="-4.591967" z3="-0.856660"/>
+  <atom id="a6" elementType="S" hydrogenCount="0" x3="-0.711725" y3="-3.273751" z3="0.515433"/>
+  <atom id="a7" elementType="S" hydrogenCount="0" x3="0.711725" y3="-1.884150" z3="0.968243"/>
+  <atom id="a8" elementType="S" hydrogenCount="0" x3="0.855161" y3="-0.557846" z3="-0.627017"/>
+ </atomArray>
+ <bondArray>
+  <bond atomRefs2="a1 a2" order="1"/>
+  <bond atomRefs2="a5 a6" order="1"/>
+  <bond atomRefs2="a4 a8" order="1"/>
+  <bond atomRefs2="a4 a3" order="1"/>
+  <bond atomRefs2="a8 a7" order="1"/>
+  <bond atomRefs2="a2 a3" order="1"/>
+  <bond atomRefs2="a6 a7" order="1"/>
+ </bondArray>
+</molecule>

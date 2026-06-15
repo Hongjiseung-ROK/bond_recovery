@@ -1,0 +1,23 @@
+molecule_id,formula,charge,multiplicity,predicted_smiles,n_candidates,blind_label,blind_reason,self_consistent,mode,runtime_s
+avogadro_methane_gaussian,CH4,0,1,C,1,PASS_ASSUMPTION,self_consistent_no_reference,True,exhaustive,0.011
+cclib_Gaussian03_dvb,C10H10,0,1,C=Cc1ccc(C=C)cc1,1,PASS_ASSUMPTION,self_consistent_no_reference,True,exhaustive,0.002
+cclib_Gaussian09_dvb,C10H10,0,1,C=Cc1ccc(C=C)cc1,1,PASS_ASSUMPTION,self_consistent_no_reference,True,exhaustive,0.001
+cclib_Gaussian16_dvb,C10H10,0,1,C=Cc1ccc(C=C)cc1,1,PASS_ASSUMPTION,self_consistent_no_reference,True,exhaustive,0.001
+pyxdh_H2O2_B3LYP_freq,H2O2,0,1,OO,1,PASS_ASSUMPTION,self_consistent_no_reference,True,exhaustive,0.0
+pyxdh_H2O2_HF_freq,H2O2,0,1,OO,1,PASS_ASSUMPTION,self_consistent_no_reference,True,exhaustive,0.0
+quickff_H2_gaussian,H2,0,1,[H][H],1,PASS_ASSUMPTION,self_consistent_no_reference,True,exhaustive,0.0
+quickff_ammonia_gaussian,H3N,0,1,N,1,PASS_ASSUMPTION,self_consistent_no_reference,True,exhaustive,0.0
+quickff_benzene_gaussian,C6H6,0,1,c1ccccc1,1,PASS_ASSUMPTION,self_consistent_no_reference,True,exhaustive,0.0
+quickff_ethane_gaussian,C2H6,0,1,CC,1,PASS_ASSUMPTION,self_consistent_no_reference,True,exhaustive,0.0
+quickff_ethanol_gaussian,C2H6O,0,1,CCO,1,PASS_ASSUMPTION,self_consistent_no_reference,True,exhaustive,0.0
+quickff_ethene_gaussian,C2H4,0,1,C=C,1,PASS_ASSUMPTION,self_consistent_no_reference,True,exhaustive,0.0
+quickff_methane_gaussian,CH4,0,1,C,1,PASS_ASSUMPTION,self_consistent_no_reference,True,exhaustive,0.0
+quickff_water_gaussian,H2O,0,1,O,1,PASS_ASSUMPTION,self_consistent_no_reference,True,exhaustive,0.0
+rzepa_19440338_checkpoint,S8,-2,1,,0,FAIL,no_valid_candidate (exhaustive),False,no_valid_candidate (exhaustive),0.0
+rzepa_19448372_checkpoint,S9,0,1,s1ssssssss1,1,PASS_ASSUMPTION,self_consistent_no_reference,True,exhaustive,0.0
+rzepa_19510269_checkpoint,CH2O,0,1,,0,FAIL,no_valid_candidate (exhaustive),False,no_valid_candidate (exhaustive),0.0
+rzepa_19513560_checkpoint,C2H2F2O2,0,1,,0,FAIL,no_valid_candidate (exhaustive),False,no_valid_candidate (exhaustive),0.0
+rzepa_19514942_checkpoint,C3H4O,0,1,C=CC=O,1,PASS_ASSUMPTION,self_consistent_no_reference,True,exhaustive,0.0
+rzepa_19592210_checkpoint,C2H4O2,0,1,,0,FAIL,no_valid_candidate (exhaustive),False,no_valid_candidate (exhaustive),0.0
+rzepa_20048028_checkpoint,S7,0,1,s1ssssss1,1,PASS_ASSUMPTION,self_consistent_no_reference,True,exhaustive,0.0
+rzepa_20538194_checkpoint,C12H11NO2,0,1,CC12C(=O)CON1C=C2c1ccccc1,1,PASS_ASSUMPTION,self_consistent_no_reference,True,exhaustive,0.002

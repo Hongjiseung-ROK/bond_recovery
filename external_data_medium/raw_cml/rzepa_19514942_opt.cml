@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<molecule id="HC=CH=CH-OH-14-2-2-3-2-5-2.log" xmlns="http://www.xml-cml.org/schema">
+ <atomArray>
+  <atom id="a1" elementType="C" hydrogenCount="2" x3="-1.466717" y3="-0.463491" z3="-0.000403"/>
+  <atom id="a2" elementType="H" hydrogenCount="0" x3="-2.542913" y3="-0.357495" z3="0.000424"/>
+  <atom id="a3" elementType="C" hydrogenCount="1" x3="-0.663903" y3="0.594156" z3="0.000738"/>
+  <atom id="a4" elementType="H" hydrogenCount="0" x3="-1.059026" y3="1.602535" z3="0.002286"/>
+  <atom id="a5" elementType="C" hydrogenCount="1" x3="0.808873" y3="0.460627" z3="-0.000791"/>
+  <atom id="a6" elementType="O" hydrogenCount="0" x3="1.402712" y3="-0.592189" z3="0.000799"/>
+  <atom id="a7" elementType="H" hydrogenCount="0" x3="-1.058733" y3="-1.466720" z3="-0.002674"/>
+  <atom id="a8" elementType="H" hydrogenCount="0" x3="1.369464" y3="1.411440" z3="-0.003694"/>
+ </atomArray>
+ <bondArray>
+  <bond atomRefs2="a8 a5" order="1"/>
+  <bond atomRefs2="a7 a1" order="1"/>
+  <bond atomRefs2="a5 a3" order="1"/>
+  <bond atomRefs2="a5 a6" order="2"/>
+  <bond atomRefs2="a1 a2" order="1"/>
+  <bond atomRefs2="a1 a3" order="2"/>
+  <bond atomRefs2="a3 a4" order="1"/>
+ </bondArray>
+</molecule>

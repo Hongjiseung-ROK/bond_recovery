@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<molecule id="FCOH-separated-monomer.log" xmlns="http://www.xml-cml.org/schema">
+ <atomArray>
+  <atom id="a1" elementType="C" hydrogenCount="0" x3="499.984313" y3="-0.520899" z3="-0.000897"/>
+  <atom id="a2" elementType="C" hydrogenCount="0" x3="-499.984306" y3="0.520889" z3="0.000897"/>
+  <atom id="a3" elementType="O" hydrogenCount="1" x3="-499.434682" y3="-0.646763" z3="0.000894"/>
+  <atom id="a4" elementType="H" hydrogenCount="0" x3="-498.477557" y3="-0.532718" z3="0.000896"/>
+  <atom id="a5" elementType="O" hydrogenCount="1" x3="499.434677" y3="0.646746" z3="-0.000894"/>
+  <atom id="a6" elementType="H" hydrogenCount="0" x3="498.477553" y3="0.532689" z3="-0.000895"/>
+  <atom id="a7" elementType="F" hydrogenCount="0" x3="-501.284250" y3="0.285280" z3="0.000893"/>
+  <atom id="a8" elementType="F" hydrogenCount="0" x3="501.284251" y3="-0.285255" z3="-0.000894"/>
+ </atomArray>
+ <bondArray>
+  <bond atomRefs2="a1 a5" order="1"/>
+  <bond atomRefs2="a1 a8" order="1"/>
+  <bond atomRefs2="a6 a5" order="1"/>
+  <bond atomRefs2="a7 a2" order="1"/>
+  <bond atomRefs2="a3 a4" order="1"/>
+  <bond atomRefs2="a3 a2" order="1"/>
+ </bondArray>
+</molecule>

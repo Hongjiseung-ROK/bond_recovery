@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<molecule id="cyclo-S9.log" xmlns="http://www.xml-cml.org/schema">
+ <atomArray>
+  <atom id="a1" elementType="S" hydrogenCount="0" x3="1.059931" y3="-1.319574" z3="1.219100"/>
+  <atom id="a2" elementType="S" hydrogenCount="0" x3="2.645400" y3="-0.572697" z3="0.194254"/>
+  <atom id="a3" elementType="S" hydrogenCount="0" x3="1.910921" y3="0.912721" z3="-1.046986"/>
+  <atom id="a4" elementType="S" hydrogenCount="0" x3="1.008197" y3="2.269294" z3="0.190875"/>
+  <atom id="a5" elementType="S" hydrogenCount="0" x3="-1.006000" y3="2.270519" z3="-0.190115"/>
+  <atom id="a6" elementType="S" hydrogenCount="0" x3="-1.910274" y3="0.913420" z3="1.046683"/>
+  <atom id="a7" elementType="S" hydrogenCount="0" x3="-2.646050" y3="-0.569600" z3="-0.195548"/>
+  <atom id="a8" elementType="S" hydrogenCount="0" x3="-1.060639" y3="-1.319615" z3="-1.219073"/>
+  <atom id="a9" elementType="S" hydrogenCount="0" x3="-0.001485" y3="-2.584468" z3="0.000810"/>
+ </atomArray>
+ <bondArray>
+  <bond atomRefs2="a8 a7" order="1"/>
+  <bond atomRefs2="a8 a9" order="1"/>
+  <bond atomRefs2="a3 a4" order="1"/>
+  <bond atomRefs2="a3 a2" order="1"/>
+  <bond atomRefs2="a7 a6" order="1"/>
+  <bond atomRefs2="a5 a4" order="1"/>
+  <bond atomRefs2="a5 a6" order="1"/>
+  <bond atomRefs2="a9 a1" order="1"/>
+  <bond atomRefs2="a2 a1" order="1"/>
+ </bondArray>
+</molecule>
