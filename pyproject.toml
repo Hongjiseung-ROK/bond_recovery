@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bond-recovery"
+version = "0.1.0"
+description = "Recover and visualize atom-pair bond information from Gaussian FChk files."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy",
+  "pandas",
+  "rdkit",
+  "pyscf",
+]
+
+[project.scripts]
+bond-recovery = "bond_recovery.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
