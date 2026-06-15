@@ -149,6 +149,31 @@ def parse_connectivity(text: str, n_atoms: int) -> set[tuple[int, int]]:
     return pairs
 
 
+def connectivity_orders(text: str, n_atoms: int) -> dict[tuple[int, int], float]:
+    """Parse the FChk IBond/RBond connection table into {(i,j): bond_order}.
+
+    Returns formal bond orders as stored by Gaussian (provenance from the input /
+    geom=connectivity). Note: this convention is builder-dependent and NOT a
+    reliable formal-order source on its own (e.g. some files store an aromatic
+    1.5, others store 1.0 for a genuine double bond). Atom indices are 1-based.
+    """
+    max_bond = scalar(text, "MxBond", int)
+    n_bond = array(text, "NBond", int)
+    i_bond = array(text, "IBond", int)
+    r_bond = array(text, "RBond", float)
+    if max_bond is None or n_bond is None or i_bond is None:
+        return {}
+    orders: dict[tuple[int, int], float] = {}
+    for atom in range(1, n_atoms + 1):
+        start = (atom - 1) * max_bond
+        for offset in range(n_bond[atom - 1]):
+            other = i_bond[start + offset]
+            if other > 0 and other != atom:
+                order = r_bond[start + offset] if r_bond else 1.0
+                orders[tuple(sorted((atom, other)))] = float(order)
+    return orders
+
+
 def overlap_from_mo_coefficients(text: str, n_basis: int) -> np.ndarray:
     coeffs = array(text, "Alpha MO coefficients", float)
     if not coeffs or len(coeffs) != n_basis * n_basis:

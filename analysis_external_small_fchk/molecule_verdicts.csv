@@ -1,0 +1,13 @@
+molecule_id,formula,charge,multiplicity,best_method,best_smiles,reference_smiles,decision_label,is_recovery_deterministic,required_extra_assumptions,notes
+avogadro_methane_gaussian,CH4,0,1,E_hybrid_graph_search,C,C,PASS_FULL,yes,none,valence+multiplicity constrained search (exhaustive)
+pyxdh_H2O2_B3LYP_freq,H2O2,0,1,E_hybrid_graph_search,OO,OO,PASS_FULL,yes,none,valence+multiplicity constrained search (exhaustive)
+pyxdh_H2O2_HF_freq,H2O2,0,1,E_hybrid_graph_search,OO,OO,PASS_FULL,yes,none,valence+multiplicity constrained search (exhaustive)
+quickff_H2_gaussian,H2,0,1,E_hybrid_graph_search,[H][H],[H][H],PASS_FULL,yes,none,valence+multiplicity constrained search (exhaustive)
+quickff_ammonia_gaussian,H3N,0,1,E_hybrid_graph_search,N,N,PASS_FULL,yes,none,valence+multiplicity constrained search (exhaustive)
+quickff_benzene_gaussian,C6H6,0,1,E_hybrid_graph_search,c1ccccc1,c1ccccc1,PASS_FULL,yes,none,valence+multiplicity constrained search (exhaustive)
+quickff_ethane_gaussian,C2H6,0,1,E_hybrid_graph_search,CC,CC,PASS_FULL,yes,none,valence+multiplicity constrained search (exhaustive)
+quickff_ethanol_gaussian,C2H6O,0,1,E_hybrid_graph_search,CCO,CCO,PASS_FULL,yes,none,valence+multiplicity constrained search (exhaustive)
+quickff_ethene_gaussian,C2H4,0,1,E_hybrid_graph_search,C=C,C=C,PASS_FULL,yes,none,valence+multiplicity constrained search (exhaustive)
+quickff_methane_gaussian,CH4,0,1,E_hybrid_graph_search,C,C,PASS_FULL,yes,none,valence+multiplicity constrained search (exhaustive)
+quickff_water_gaussian,H2O,0,1,E_hybrid_graph_search,O,O,PASS_FULL,yes,none,valence+multiplicity constrained search (exhaustive)
+rzepa_20538194_checkpoint,C12H11NO2,0,1,E_hybrid_graph_search,CC12C(=O)CON1C=C2c1ccccc1,CC12C(=O)CON1C=C2c1ccccc1,PASS_FULL,yes,none,valence+multiplicity constrained search (exhaustive)

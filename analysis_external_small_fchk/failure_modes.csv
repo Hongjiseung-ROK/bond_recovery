@@ -1,0 +1,17 @@
+molecule_id,method,failure_type,failure_reason,canonical_smiles
+quickff_H2_gaussian,B_geometry_single,FAIL,reference_mismatch,[H].[H]
+quickff_benzene_gaussian,B_geometry_single,FAIL,reference_mismatch,[CH]1[CH][CH][CH][CH][CH]1
+quickff_benzene_gaussian,D_mayer_single_t0.20,FAIL,reference_mismatch,[CH]1[CH][CH][CH][CH][CH]1
+quickff_benzene_gaussian,D_mayer_single_t0.30,FAIL,reference_mismatch,[CH]1[CH][CH][CH][CH][CH]1
+quickff_benzene_gaussian,D_mayer_single_t0.50,FAIL,reference_mismatch,[CH]1[CH][CH][CH][CH][CH]1
+quickff_benzene_gaussian,D_mayer_formal_t0.30,FAIL,"AtomValenceException: Explicit valence for atom # 1 C, 5, is greater than permitted",
+quickff_ethene_gaussian,B_geometry_single,FAIL,reference_mismatch,[CH2][CH2]
+quickff_ethene_gaussian,C_ibond_rbond,FAIL,reference_mismatch,[CH2][CH2]
+quickff_ethene_gaussian,D_mayer_single_t0.20,FAIL,reference_mismatch,[CH2][CH2]
+quickff_ethene_gaussian,D_mayer_single_t0.30,FAIL,reference_mismatch,[CH2][CH2]
+quickff_ethene_gaussian,D_mayer_single_t0.50,FAIL,reference_mismatch,[CH2][CH2]
+rzepa_20538194_checkpoint,B_geometry_single,FAIL,reference_mismatch,CC12[C]([O])CON1[CH][C]2[C]1[CH][CH][CH][CH][CH]1
+rzepa_20538194_checkpoint,D_mayer_single_t0.20,FAIL,reference_mismatch,CC12[C]([O])CON1[CH][C]2[C]1[CH][CH][CH][CH][CH]1
+rzepa_20538194_checkpoint,D_mayer_single_t0.30,FAIL,reference_mismatch,CC12[C]([O])CON1[CH][C]2[C]1[CH][CH][CH][CH][CH]1
+rzepa_20538194_checkpoint,D_mayer_single_t0.50,FAIL,reference_mismatch,CC12[C]([O])CON1[CH][C]2[C]1[CH][CH][CH][CH][CH]1
+rzepa_20538194_checkpoint,D_mayer_formal_t0.30,FAIL,"AtomValenceException: Explicit valence for atom # 8 C, 5, is greater than permitted",

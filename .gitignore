@@ -11,3 +11,9 @@ outputs/*
 !outputs/.gitkeep
 !outputs/README_assets/
 !outputs/README_assets/*.png
+
+# External data: keep small reproducible inputs + manifests/analysis, but not
+# the bulky clone, the 16 MB Zenodo checkpoint, or regenerable outputs.
+external_data/raw_other/QuickFF/
+external_data/raw_fchk/rzepa_20538194_checkpoint.fchk
+external_outputs/

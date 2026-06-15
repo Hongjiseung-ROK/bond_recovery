@@ -1,0 +1,32 @@
+NOTE: wget not installed in environment; using 'curl -sSL' instead (equivalent GET).
+=== Part 2: GitHub raw FChk ===
+[12:47:07] GET https://raw.githubusercontent.com/cryos/avogadro/master/testfiles/methane-gaussian.fchk -> external_data/raw_fchk/avogadro_methane_gaussian.fchk  http=200 bytes=21695
+[12:47:08] GET https://raw.githubusercontent.com/ajz34/Py_xDH/master/pyxdh/Validation/gaussian/H2O2-HF-freq.fchk -> external_data/raw_fchk/pyxdh_H2O2_HF_freq.fchk  http=200 bytes=28487
+[12:47:08] GET https://raw.githubusercontent.com/ajz34/Py_xDH/master/pyxdh/Validation/gaussian/H2O2-B3LYP-freq.fchk -> external_data/raw_fchk/pyxdh_H2O2_B3LYP_freq.fchk  http=200 bytes=27034
+=== Part 3: QuickFF shallow clone ===
+Cloning into 'external_data/raw_other/QuickFF'...
+clone OK
+--- found fchk files ---
+external_data/raw_other/QuickFF/quickff/data/systems/H2/gaussian.fchk
+external_data/raw_other/QuickFF/quickff/data/systems/water/gaussian.fchk
+external_data/raw_other/QuickFF/quickff/data/systems/benzene/gaussian.fchk
+external_data/raw_other/QuickFF/quickff/data/systems/methane/gaussian.fchk
+external_data/raw_other/QuickFF/quickff/data/systems/ethanol/gaussian.fchk
+external_data/raw_other/QuickFF/quickff/data/systems/ethene/gaussian.fchk
+external_data/raw_other/QuickFF/quickff/data/systems/ethane/gaussian.fchk
+external_data/raw_other/QuickFF/quickff/data/systems/amoniak/gaussian.fchk
+=== Part 3: copy QuickFF subset ===
+copied benzene -> external_data/raw_fchk/quickff_benzene_gaussian.fchk (729419 bytes)
+copied water -> external_data/raw_fchk/quickff_water_gaussian.fchk (41715 bytes)
+copied ethene -> external_data/raw_fchk/quickff_ethene_gaussian.fchk (134114 bytes)
+copied ethanol -> external_data/raw_fchk/quickff_ethanol_gaussian.fchk (284183 bytes)
+copied ethane -> external_data/raw_fchk/quickff_ethane_gaussian.fchk (182995 bytes)
+copied methane -> external_data/raw_fchk/quickff_methane_gaussian.fchk (69880 bytes)
+copied amoniak -> external_data/raw_fchk/quickff_ammonia_gaussian.fchk (54823 bytes)
+copied H2 -> external_data/raw_fchk/quickff_H2_gaussian.fchk (16165 bytes)
+=== Part 4: Zenodo 20538194 metadata ===
+=== Part 4: Zenodo downloads (skipping 33MB Rawbinaryarray.baf) ===
+[12:48:16] GET https://zenodo.org/api/records/20538194/files/opt.cml/content -> external_data/raw_cml/rzepa_20538194_opt.cml http=200 bytes=3759
+[12:48:17] GET https://zenodo.org/api/records/20538194/files/73-TS-cis-O-reactant.gjf/content -> external_data/raw_other/rzepa_20538194.gjf http=200 bytes=1701
+[12:48:20] GET https://zenodo.org/api/records/20538194/files/73-TS-cis-O-reactant.log/content -> external_data/raw_logs/rzepa_20538194.log http=200 bytes=485080
+[12:49:00] GET https://zenodo.org/api/records/20538194/files/checkpoint.fchk/content -> external_data/raw_fchk/rzepa_20538194_checkpoint.fchk http=200 bytes=15854890

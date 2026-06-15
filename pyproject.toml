@@ -21,3 +21,7 @@ bond-recovery = "bond_recovery.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+norecursedirs = ["external_data", "external_outputs", "*.egg", ".git"]

@@ -69,13 +69,14 @@ def recover_pairs(record: FchkRecord, recovered_threshold: float = 0.30) -> tupl
     overlap = record.overlap
     ps_total = p_total @ overlap
     if record.density_spin is not None:
-        p_alpha = 0.5 * (record.density_total + record.density_spin)
-        p_beta = 0.5 * (record.density_total - record.density_spin)
-        ps_alpha = p_alpha @ overlap
-        ps_beta = p_beta @ overlap
+        # Standard open-shell Mayer/Wiberg index (Mayer 1986; Bridgeman 2001):
+        #   B_AB = sum[(D S)(D S) + (P^s S)(P^s S)],  D=total, P^s=spin density.
+        # This is twice the alpha/beta-only form and reduces to the restricted
+        # total-density convention when the spin density is zero.
+        ps_spin = record.density_spin @ overlap
         spin_treatment = "unrestricted_total_plus_spin_density"
     else:
-        ps_alpha = ps_beta = None
+        ps_spin = None
         spin_treatment = "restricted_total_density"
 
     n_atoms = len(record.elements)
@@ -84,9 +85,9 @@ def recover_pairs(record: FchkRecord, recovered_threshold: float = 0.30) -> tupl
         ao_i = [idx for idx, atom in enumerate(record.ao_to_atom) if atom == atom_i]
         for atom_j in range(atom_i + 1, n_atoms + 1):
             ao_j = [idx for idx, atom in enumerate(record.ao_to_atom) if atom == atom_j]
-            if ps_alpha is not None and ps_beta is not None:
+            if ps_spin is not None:
                 mayer = sum(
-                    ps_alpha[mu, nu] * ps_alpha[nu, mu] + ps_beta[mu, nu] * ps_beta[nu, mu]
+                    ps_total[mu, nu] * ps_total[nu, mu] + ps_spin[mu, nu] * ps_spin[nu, mu]
                     for mu in ao_i
                     for nu in ao_j
                 )

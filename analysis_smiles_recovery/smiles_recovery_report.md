@@ -10,12 +10,12 @@ The best full-pass result for this dataset comes from RDKit coordinate perceptio
 
 | molecule_id               | formula   |   charge |   multiplicity |   n_atoms |   n_recovered_mayer_gt_0p30 |   n_recovered_mayer_gt_0p70 |   n_geometry_bonds | trace_ps_ok   |
 |:--------------------------|:----------|---------:|---------------:|----------:|----------------------------:|----------------------------:|-------------------:|:--------------|
-| CH3-B2PLYP-freq           | CH3       |        0 |              2 |         4 |                           2 |                           0 |                  1 | True          |
-| CH3-B3LYP-freq            | CH3       |        0 |              2 |         4 |                           3 |                           0 |                  1 | True          |
-| CH3-HF-freq               | CH3       |        0 |              2 |         4 |                           2 |                           0 |                  1 | True          |
-| CH3-MP2-freq              | CH3       |        0 |              2 |         4 |                           2 |                           0 |                  1 | True          |
-| CH3-XYG3-force            | CH3       |        0 |              2 |         4 |                           3 |                           0 |                  1 | True          |
-| CH3-XYGJOS-force          | CH3       |        0 |              2 |         4 |                           3 |                           0 |                  1 | True          |
+| CH3-B2PLYP-freq           | CH3       |        0 |              2 |         4 |                           3 |                           2 |                  1 | True          |
+| CH3-B3LYP-freq            | CH3       |        0 |              2 |         4 |                           3 |                           3 |                  1 | True          |
+| CH3-HF-freq               | CH3       |        0 |              2 |         4 |                           2 |                           2 |                  1 | True          |
+| CH3-MP2-freq              | CH3       |        0 |              2 |         4 |                           2 |                           2 |                  1 | True          |
+| CH3-XYG3-force            | CH3       |        0 |              2 |         4 |                           3 |                           3 |                  1 | True          |
+| CH3-XYGJOS-force          | CH3       |        0 |              2 |         4 |                           3 |                           3 |                  1 | True          |
 | H2O2-B2PLYP-freq          | H2O2      |        0 |              1 |         4 |                           3 |                           2 |                  3 | True          |
 | H2O2-B3LYP-freq           | H2O2      |        0 |              1 |         4 |                           3 |                           2 |                  3 | True          |
 | H2O2-HF-freq              | H2O2      |        0 |              1 |         4 |                           3 |                           2 |                  3 | True          |
@@ -64,37 +64,37 @@ A. RDKit coordinate-only `DetermineBonds`; B. geometry covalent-radii single bon
 |:-----------------------------|----:|-------------------:|------------:|------------------:|----------:|-------:|------------:|
 | A_rdkit_coordinate_only      |  19 |                 19 |          13 |                 0 |         6 |      0 |          13 |
 | B_geometry_radii_single      |  19 |                 19 |           0 |                13 |         0 |      6 |          13 |
-| C_mayer_connectivity_single  |  95 |                 91 |           0 |                66 |         0 |     29 |          66 |
-| D_mayer_formal_order         |  95 |                 91 |           0 |                66 |         0 |     29 |          66 |
+| C_mayer_connectivity_single  |  95 |                 91 |           0 |                75 |         0 |     20 |          75 |
+| D_mayer_formal_order         |  95 |                 91 |           0 |                75 |         0 |     20 |          75 |
 | E_hybrid_valence_constrained |  19 |                 19 |           0 |                19 |         0 |      0 |          19 |
-| F_sdf_existing               |  57 |                 57 |           0 |                29 |         0 |     28 |          29 |
+| F_sdf_existing               |  57 |                 57 |           0 |                30 |         0 |     27 |          30 |
 | G_fchk_connectivity_single   |  19 |                 19 |           0 |                13 |         0 |      6 |          13 |
 
-Overall formula-match rate across all method attempts: 0.957. Overall sanitization success rate: 0.975. Exact reference match rate across reference-bearing attempts: 0.695. These aggregate numbers include deliberately weak baseline methods, so method-specific rows are more meaningful than the aggregate.
+Overall formula-match rate across all method attempts: 0.957. Overall sanitization success rate: 0.975. Exact reference match rate across reference-bearing attempts: 0.756. These aggregate numbers include deliberately weak baseline methods, so method-specific rows are more meaningful than the aggregate.
 
 ## Molecule-by-molecule conclusion
 
-| molecule_id               | method                       | threshold_scheme                    | canonical_smiles   | decision_label   |   confidence | failure_reason   | notes                                                                                                  |
-|:--------------------------|:-----------------------------|:------------------------------------|:-------------------|:-----------------|-------------:|:-----------------|:-------------------------------------------------------------------------------------------------------|
-| CH3-B2PLYP-freq           | C_mayer_connectivity_single  | mayer_gt_0.10                       | [CH3]              | PASS_ASSUMPTION  |         0.75 |                  | Mayer threshold connectivity; all bonds single                                                         |
-| CH3-B3LYP-freq            | C_mayer_connectivity_single  | mayer_gt_0.10                       | [CH3]              | PASS_ASSUMPTION  |         0.75 |                  | Mayer threshold connectivity; all bonds single                                                         |
-| CH3-HF-freq               | E_hybrid_valence_constrained | mayer_rank_geometry_valence_radical | [CH3]              | PASS_ASSUMPTION  |         0.75 |                  | H attached to best heavy-atom Mayer partner; heavy-heavy by geometry/Mayer; radicals from multiplicity |
-| CH3-MP2-freq              | E_hybrid_valence_constrained | mayer_rank_geometry_valence_radical | [CH3]              | PASS_ASSUMPTION  |         0.75 |                  | H attached to best heavy-atom Mayer partner; heavy-heavy by geometry/Mayer; radicals from multiplicity |
-| CH3-XYG3-force            | C_mayer_connectivity_single  | mayer_gt_0.10                       | [CH3]              | PASS_ASSUMPTION  |         0.75 |                  | Mayer threshold connectivity; all bonds single                                                         |
-| CH3-XYGJOS-force          | C_mayer_connectivity_single  | mayer_gt_0.10                       | [CH3]              | PASS_ASSUMPTION  |         0.75 |                  | Mayer threshold connectivity; all bonds single                                                         |
-| H2O2-B2PLYP-freq          | A_rdkit_coordinate_only      | DetermineBonds                      | OO                 | PASS_FULL        |         0.95 |                  | RDKit DetermineBonds from XYZ coordinates                                                              |
-| H2O2-B3LYP-freq           | A_rdkit_coordinate_only      | DetermineBonds                      | OO                 | PASS_FULL        |         0.95 |                  | RDKit DetermineBonds from XYZ coordinates                                                              |
-| H2O2-HF-freq              | A_rdkit_coordinate_only      | DetermineBonds                      | OO                 | PASS_FULL        |         0.95 |                  | RDKit DetermineBonds from XYZ coordinates                                                              |
-| H2O2-MP2-freq             | A_rdkit_coordinate_only      | DetermineBonds                      | OO                 | PASS_FULL        |         0.95 |                  | RDKit DetermineBonds from XYZ coordinates                                                              |
-| H2O2-XYG3-force           | A_rdkit_coordinate_only      | DetermineBonds                      | OO                 | PASS_FULL        |         0.95 |                  | RDKit DetermineBonds from XYZ coordinates                                                              |
-| H2O2-XYGJOS-force         | A_rdkit_coordinate_only      | DetermineBonds                      | OO                 | PASS_FULL        |         0.95 |                  | RDKit DetermineBonds from XYZ coordinates                                                              |
-| NH3-B2PLYP-freq           | A_rdkit_coordinate_only      | DetermineBonds                      | N                  | PASS_FULL        |         0.95 |                  | RDKit DetermineBonds from XYZ coordinates                                                              |
-| NH3-B3LYP-freq            | A_rdkit_coordinate_only      | DetermineBonds                      | N                  | PASS_FULL        |         0.95 |                  | RDKit DetermineBonds from XYZ coordinates                                                              |
-| NH3-HF-freq               | A_rdkit_coordinate_only      | DetermineBonds                      | N                  | PASS_FULL        |         0.95 |                  | RDKit DetermineBonds from XYZ coordinates                                                              |
-| NH3-MP2-freq              | A_rdkit_coordinate_only      | DetermineBonds                      | N                  | PASS_FULL        |         0.95 |                  | RDKit DetermineBonds from XYZ coordinates                                                              |
-| NH3-XYG3-freq             | A_rdkit_coordinate_only      | DetermineBonds                      | N                  | PASS_FULL        |         0.95 |                  | RDKit DetermineBonds from XYZ coordinates                                                              |
-| NH3-XYGJOS-freq           | A_rdkit_coordinate_only      | DetermineBonds                      | N                  | PASS_FULL        |         0.95 |                  | RDKit DetermineBonds from XYZ coordinates                                                              |
-| methane-gaussian_avogadro | A_rdkit_coordinate_only      | DetermineBonds                      | C                  | PASS_FULL        |         0.95 |                  | RDKit DetermineBonds from XYZ coordinates                                                              |
+| molecule_id               | method                      | threshold_scheme   | canonical_smiles   | decision_label   |   confidence | failure_reason   | notes                                          |
+|:--------------------------|:----------------------------|:-------------------|:-------------------|:-----------------|-------------:|:-----------------|:-----------------------------------------------|
+| CH3-B2PLYP-freq           | C_mayer_connectivity_single | mayer_gt_0.10      | [CH3]              | PASS_ASSUMPTION  |         0.75 |                  | Mayer threshold connectivity; all bonds single |
+| CH3-B3LYP-freq            | C_mayer_connectivity_single | mayer_gt_0.10      | [CH3]              | PASS_ASSUMPTION  |         0.75 |                  | Mayer threshold connectivity; all bonds single |
+| CH3-HF-freq               | C_mayer_connectivity_single | mayer_gt_0.10      | [CH3]              | PASS_ASSUMPTION  |         0.75 |                  | Mayer threshold connectivity; all bonds single |
+| CH3-MP2-freq              | C_mayer_connectivity_single | mayer_gt_0.10      | [CH3]              | PASS_ASSUMPTION  |         0.75 |                  | Mayer threshold connectivity; all bonds single |
+| CH3-XYG3-force            | C_mayer_connectivity_single | mayer_gt_0.10      | [CH3]              | PASS_ASSUMPTION  |         0.75 |                  | Mayer threshold connectivity; all bonds single |
+| CH3-XYGJOS-force          | C_mayer_connectivity_single | mayer_gt_0.10      | [CH3]              | PASS_ASSUMPTION  |         0.75 |                  | Mayer threshold connectivity; all bonds single |
+| H2O2-B2PLYP-freq          | A_rdkit_coordinate_only     | DetermineBonds     | OO                 | PASS_FULL        |         0.95 |                  | RDKit DetermineBonds from XYZ coordinates      |
+| H2O2-B3LYP-freq           | A_rdkit_coordinate_only     | DetermineBonds     | OO                 | PASS_FULL        |         0.95 |                  | RDKit DetermineBonds from XYZ coordinates      |
+| H2O2-HF-freq              | A_rdkit_coordinate_only     | DetermineBonds     | OO                 | PASS_FULL        |         0.95 |                  | RDKit DetermineBonds from XYZ coordinates      |
+| H2O2-MP2-freq             | A_rdkit_coordinate_only     | DetermineBonds     | OO                 | PASS_FULL        |         0.95 |                  | RDKit DetermineBonds from XYZ coordinates      |
+| H2O2-XYG3-force           | A_rdkit_coordinate_only     | DetermineBonds     | OO                 | PASS_FULL        |         0.95 |                  | RDKit DetermineBonds from XYZ coordinates      |
+| H2O2-XYGJOS-force         | A_rdkit_coordinate_only     | DetermineBonds     | OO                 | PASS_FULL        |         0.95 |                  | RDKit DetermineBonds from XYZ coordinates      |
+| NH3-B2PLYP-freq           | A_rdkit_coordinate_only     | DetermineBonds     | N                  | PASS_FULL        |         0.95 |                  | RDKit DetermineBonds from XYZ coordinates      |
+| NH3-B3LYP-freq            | A_rdkit_coordinate_only     | DetermineBonds     | N                  | PASS_FULL        |         0.95 |                  | RDKit DetermineBonds from XYZ coordinates      |
+| NH3-HF-freq               | A_rdkit_coordinate_only     | DetermineBonds     | N                  | PASS_FULL        |         0.95 |                  | RDKit DetermineBonds from XYZ coordinates      |
+| NH3-MP2-freq              | A_rdkit_coordinate_only     | DetermineBonds     | N                  | PASS_FULL        |         0.95 |                  | RDKit DetermineBonds from XYZ coordinates      |
+| NH3-XYG3-freq             | A_rdkit_coordinate_only     | DetermineBonds     | N                  | PASS_FULL        |         0.95 |                  | RDKit DetermineBonds from XYZ coordinates      |
+| NH3-XYGJOS-freq           | A_rdkit_coordinate_only     | DetermineBonds     | N                  | PASS_FULL        |         0.95 |                  | RDKit DetermineBonds from XYZ coordinates      |
+| methane-gaussian_avogadro | A_rdkit_coordinate_only     | DetermineBonds     | C                  | PASS_FULL        |         0.95 |                  | RDKit DetermineBonds from XYZ coordinates      |
 
 ## Comparison of methods
 

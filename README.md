@@ -70,6 +70,17 @@ into chemically valid **SMILES**, and search for the best method to do so.
   constrained graph search** that recovers **all 19 molecules** (13 PASS_FULL
   closed-shell + 6 PASS_ASSUMPTION radicals), beating RDKit `rdDetermineBonds`
   (13/19, fails every radical) and any single Mayer threshold.
+- [`analysis_external_small_fchk/`](analysis_external_small_fchk/README.md) —
+  validation on **small external public FChk data** (Avogadro, Py_xDH, QuickFF,
+  one Zenodo CC0 record). The hybrid graph search recovers **all 12 external
+  molecules as PASS_FULL**, including aromatic benzene, unsaturated ethene (C=C),
+  and a real-world 26-atom Zenodo transition state matching its `opt.cml`
+  reference. Confirms IBond/RBond is builder-dependent (it misses the ethene C=C)
+  and that a single Mayer threshold cannot assign formal bond orders.
+
+The open-shell **Mayer factor-of-2 convention bug is now fixed** in
+`src/bond_recovery/recovery.py` (standard `B = Σ[(DS)(DS)+(PˢS)(PˢS)]`), and
+`fchk.py` now parses IBond **with RBond bond orders** via `connectivity_orders()`.
 
 Key conclusion: **no single Mayer threshold is sufficient** — a stretched real
 bond (corrected Mayer ≈0.18) and a weak non-bond (≈0.12) overlap in magnitude, so

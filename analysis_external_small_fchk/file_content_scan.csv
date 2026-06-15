@@ -1,0 +1,13 @@
+molecule_id,path,is_valid_fchk,n_atoms_found,has_coordinates,has_charge,has_multiplicity,has_basis,has_shell_map,has_mo_coefficients,has_total_density,has_spin_density,has_ibond,has_rbond,notes
+avogadro_methane_gaussian,external_data/raw_fchk/avogadro_methane_gaussian.fchk,True,5,True,True,True,True,True,True,True,False,True,True,
+pyxdh_H2O2_B3LYP_freq,external_data/raw_fchk/pyxdh_H2O2_B3LYP_freq.fchk,True,4,True,True,True,True,True,True,True,False,True,True,
+pyxdh_H2O2_HF_freq,external_data/raw_fchk/pyxdh_H2O2_HF_freq.fchk,True,4,True,True,True,True,True,True,True,False,True,True,
+quickff_H2_gaussian,external_data/raw_fchk/quickff_H2_gaussian.fchk,True,2,True,True,True,True,True,True,True,False,True,True,
+quickff_ammonia_gaussian,external_data/raw_fchk/quickff_ammonia_gaussian.fchk,True,4,True,True,True,True,True,True,True,False,True,True,
+quickff_benzene_gaussian,external_data/raw_fchk/quickff_benzene_gaussian.fchk,True,12,True,True,True,True,True,True,True,False,True,True,
+quickff_ethane_gaussian,external_data/raw_fchk/quickff_ethane_gaussian.fchk,True,8,True,True,True,True,True,True,True,False,True,True,
+quickff_ethanol_gaussian,external_data/raw_fchk/quickff_ethanol_gaussian.fchk,True,9,True,True,True,True,True,True,True,False,True,True,
+quickff_ethene_gaussian,external_data/raw_fchk/quickff_ethene_gaussian.fchk,True,6,True,True,True,True,True,True,True,False,True,True,
+quickff_methane_gaussian,external_data/raw_fchk/quickff_methane_gaussian.fchk,True,5,True,True,True,True,True,True,True,False,True,True,
+quickff_water_gaussian,external_data/raw_fchk/quickff_water_gaussian.fchk,True,3,True,True,True,True,True,True,True,False,True,True,
+rzepa_20538194_checkpoint,external_data/raw_fchk/rzepa_20538194_checkpoint.fchk,True,26,True,True,True,True,True,True,True,False,True,True,

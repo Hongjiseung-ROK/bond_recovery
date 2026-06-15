@@ -1,0 +1,13 @@
+molecule_id,has_ibond,has_rbond,n_ibond_edges,rbond_values,rdkit_sanitize_success,generated_smiles,canonical_smiles,formula_match,charge_match,reference_match,decision_label,notes
+avogadro_methane_gaussian,True,True,4,1.00,True,[H]C([H])([H])[H],C,True,True,True,PASS_ASSUMPTION,
+pyxdh_H2O2_B3LYP_freq,True,True,3,1.00,True,[H]OO[H],OO,True,True,True,PASS_ASSUMPTION,
+pyxdh_H2O2_HF_freq,True,True,3,1.00,True,[H]OO[H],OO,True,True,True,PASS_ASSUMPTION,
+quickff_H2_gaussian,True,True,1,1.00,True,[H][H],[H][H],True,True,True,PASS_ASSUMPTION,
+quickff_ammonia_gaussian,True,True,3,1.00,True,[H]N([H])[H],N,True,True,True,PASS_ASSUMPTION,
+quickff_benzene_gaussian,True,True,12,1.00;1.50,True,[H]c1c([H])c([H])c([H])c([H])c1[H],c1ccccc1,True,True,True,PASS_ASSUMPTION,aromatic 1.5 in RBond
+quickff_ethane_gaussian,True,True,7,1.00,True,[H]C([H])([H])C([H])([H])[H],CC,True,True,True,PASS_ASSUMPTION,
+quickff_ethanol_gaussian,True,True,8,1.00,True,[H]OC([H])([H])C([H])([H])[H],CCO,True,True,True,PASS_ASSUMPTION,
+quickff_ethene_gaussian,True,True,5,1.00,True,[H][C]([H])[C]([H])[H],[CH2][CH2],True,True,False,FAIL,
+quickff_methane_gaussian,True,True,4,1.00,True,[H]C([H])([H])[H],C,True,True,True,PASS_ASSUMPTION,
+quickff_water_gaussian,True,True,2,1.00,True,[H]O[H],O,True,True,True,PASS_ASSUMPTION,
+rzepa_20538194_checkpoint,True,True,28,1.00;1.50;2.00,True,[H]C1=C(c2c([H])c([H])c([H])c([H])c2[H])C2(C([H])([H])[H])C(=O)C([H])([H])ON12,CC12C(=O)CON1C=C2c1ccccc1,True,True,True,PASS_ASSUMPTION,aromatic 1.5 in RBond
