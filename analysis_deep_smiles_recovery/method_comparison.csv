@@ -1,0 +1,134 @@
+molecule_id,method,generated_smiles,canonical_smiles,formula,charge,multiplicity,valid_smiles,sanitize_success,formula_match,charge_match,radical_match,graph_match_reference,exact_smiles_match_reference,method_agrees_with_consensus,decision_label,confidence,failure_reason,notes
+CH3-B2PLYP-freq,M1_corrected_mayer_single_t0.30,[H][C]([H])[H],[CH3],CH3,0,2,True,True,True,True,True,True,True,False,PASS_ASSUMPTION,0.8,,corrected total+spin Mayer; all single; radicals by valence deficit
+CH3-B2PLYP-freq,M1_corrected_mayer_single_t0.50,[H].[H][C][H],[CH2].[H],CH3,0,2,True,True,True,True,False,False,False,True,FAIL,0.15,reference_mismatch,corrected total+spin Mayer; all single; radicals by valence deficit
+CH3-B2PLYP-freq,M1_corrected_mayer_single_t0.70,[H].[H][C][H],[CH2].[H],CH3,0,2,True,True,True,True,False,False,False,True,FAIL,0.15,reference_mismatch,corrected total+spin Mayer; all single; radicals by valence deficit
+CH3-B2PLYP-freq,M2_mayer_formal_fit,[H].[H][C][H],[CH2].[H],CH3,0,2,True,True,True,True,False,False,False,True,FAIL,0.15,reference_mismatch,valence-constrained integer fit over Mayer(>0.5) connectivity
+CH3-B2PLYP-freq,M3_rdkit_determinebonds,[H].[H][C][H],[CH2].[H],CH3,0,2,True,True,True,True,False,False,False,True,FAIL,0.15,reference_mismatch,rdDetermineBonds from FChk XYZ; allowChargedFragments=closed-shell
+CH3-B2PLYP-freq,M4_fchk_ibond_rbond,[H].[H].[H][C],[CH].[H].[H],CH3,0,2,True,True,True,True,False,False,False,False,FAIL,0.15,reference_mismatch,"FChk IBond/RBond formal connectivity+orders (provenance, not electronic); INCOMPLETE/degenerate connectivity table"
+CH3-B2PLYP-freq,M6_consensus,[H].[H][C][H],[CH2].[H],CH3,0,2,True,True,True,True,False,False,False,True,FAIL,0.15,reference_mismatch,2 independent routes agree on [CH2].[H]
+CH3-B3LYP-freq,M1_corrected_mayer_single_t0.30,[H][C]([H])[H],[CH3],CH3,0,2,True,True,True,True,True,True,True,False,PASS_ASSUMPTION,0.8,,corrected total+spin Mayer; all single; radicals by valence deficit
+CH3-B3LYP-freq,M1_corrected_mayer_single_t0.50,[H][C]([H])[H],[CH3],CH3,0,2,True,True,True,True,True,True,True,False,PASS_ASSUMPTION,0.8,,corrected total+spin Mayer; all single; radicals by valence deficit
+CH3-B3LYP-freq,M1_corrected_mayer_single_t0.70,[H][C]([H])[H],[CH3],CH3,0,2,True,True,True,True,True,True,True,False,PASS_ASSUMPTION,0.8,,corrected total+spin Mayer; all single; radicals by valence deficit
+CH3-B3LYP-freq,M2_mayer_formal_fit,[H][C]([H])[H],[CH3],CH3,0,2,True,True,True,True,True,True,True,False,PASS_ASSUMPTION,0.8,,valence-constrained integer fit over Mayer(>0.5) connectivity
+CH3-B3LYP-freq,M3_rdkit_determinebonds,[H].[H][C][H],[CH2].[H],CH3,0,2,True,True,True,True,False,False,False,False,FAIL,0.15,reference_mismatch,rdDetermineBonds from FChk XYZ; allowChargedFragments=closed-shell
+CH3-B3LYP-freq,M4_fchk_ibond_rbond,[H].[H].[H][C],[CH].[H].[H],CH3,0,2,True,True,True,True,False,False,False,False,FAIL,0.15,reference_mismatch,"FChk IBond/RBond formal connectivity+orders (provenance, not electronic); INCOMPLETE/degenerate connectivity table"
+CH3-B3LYP-freq,M6_consensus,,,CH3,0,2,False,False,False,False,False,,,False,FAIL,0.0,no_consensus,fewer than 2 independent routes agree
+CH3-HF-freq,M1_corrected_mayer_single_t0.30,[H].[H][C][H],[CH2].[H],CH3,0,2,True,True,True,True,False,False,False,True,FAIL,0.15,reference_mismatch,corrected total+spin Mayer; all single; radicals by valence deficit
+CH3-HF-freq,M1_corrected_mayer_single_t0.50,[H].[H][C][H],[CH2].[H],CH3,0,2,True,True,True,True,False,False,False,True,FAIL,0.15,reference_mismatch,corrected total+spin Mayer; all single; radicals by valence deficit
+CH3-HF-freq,M1_corrected_mayer_single_t0.70,[H].[H][C][H],[CH2].[H],CH3,0,2,True,True,True,True,False,False,False,True,FAIL,0.15,reference_mismatch,corrected total+spin Mayer; all single; radicals by valence deficit
+CH3-HF-freq,M2_mayer_formal_fit,[H].[H][C][H],[CH2].[H],CH3,0,2,True,True,True,True,False,False,False,True,FAIL,0.15,reference_mismatch,valence-constrained integer fit over Mayer(>0.5) connectivity
+CH3-HF-freq,M3_rdkit_determinebonds,[H].[H][C][H],[CH2].[H],CH3,0,2,True,True,True,True,False,False,False,True,FAIL,0.15,reference_mismatch,rdDetermineBonds from FChk XYZ; allowChargedFragments=closed-shell
+CH3-HF-freq,M4_fchk_ibond_rbond,[H].[H].[H][C],[CH].[H].[H],CH3,0,2,True,True,True,True,False,False,False,False,FAIL,0.15,reference_mismatch,"FChk IBond/RBond formal connectivity+orders (provenance, not electronic); INCOMPLETE/degenerate connectivity table"
+CH3-HF-freq,M6_consensus,[H].[H][C][H],[CH2].[H],CH3,0,2,True,True,True,True,False,False,False,True,FAIL,0.15,reference_mismatch,2 independent routes agree on [CH2].[H]
+CH3-MP2-freq,M1_corrected_mayer_single_t0.30,[H].[H][C][H],[CH2].[H],CH3,0,2,True,True,True,True,False,False,False,True,FAIL,0.15,reference_mismatch,corrected total+spin Mayer; all single; radicals by valence deficit
+CH3-MP2-freq,M1_corrected_mayer_single_t0.50,[H].[H][C][H],[CH2].[H],CH3,0,2,True,True,True,True,False,False,False,True,FAIL,0.15,reference_mismatch,corrected total+spin Mayer; all single; radicals by valence deficit
+CH3-MP2-freq,M1_corrected_mayer_single_t0.70,[H].[H][C][H],[CH2].[H],CH3,0,2,True,True,True,True,False,False,False,True,FAIL,0.15,reference_mismatch,corrected total+spin Mayer; all single; radicals by valence deficit
+CH3-MP2-freq,M2_mayer_formal_fit,[H].[H][C][H],[CH2].[H],CH3,0,2,True,True,True,True,False,False,False,True,FAIL,0.15,reference_mismatch,valence-constrained integer fit over Mayer(>0.5) connectivity
+CH3-MP2-freq,M3_rdkit_determinebonds,[H].[H][C][H],[CH2].[H],CH3,0,2,True,True,True,True,False,False,False,True,FAIL,0.15,reference_mismatch,rdDetermineBonds from FChk XYZ; allowChargedFragments=closed-shell
+CH3-MP2-freq,M4_fchk_ibond_rbond,[H].[H].[H][C],[CH].[H].[H],CH3,0,2,True,True,True,True,False,False,False,False,FAIL,0.15,reference_mismatch,"FChk IBond/RBond formal connectivity+orders (provenance, not electronic); INCOMPLETE/degenerate connectivity table"
+CH3-MP2-freq,M6_consensus,[H].[H][C][H],[CH2].[H],CH3,0,2,True,True,True,True,False,False,False,True,FAIL,0.15,reference_mismatch,2 independent routes agree on [CH2].[H]
+CH3-XYG3-force,M1_corrected_mayer_single_t0.30,[H][C]([H])[H],[CH3],CH3,0,2,True,True,True,True,True,True,True,False,PASS_ASSUMPTION,0.8,,corrected total+spin Mayer; all single; radicals by valence deficit
+CH3-XYG3-force,M1_corrected_mayer_single_t0.50,[H][C]([H])[H],[CH3],CH3,0,2,True,True,True,True,True,True,True,False,PASS_ASSUMPTION,0.8,,corrected total+spin Mayer; all single; radicals by valence deficit
+CH3-XYG3-force,M1_corrected_mayer_single_t0.70,[H][C]([H])[H],[CH3],CH3,0,2,True,True,True,True,True,True,True,False,PASS_ASSUMPTION,0.8,,corrected total+spin Mayer; all single; radicals by valence deficit
+CH3-XYG3-force,M2_mayer_formal_fit,[H][C]([H])[H],[CH3],CH3,0,2,True,True,True,True,True,True,True,False,PASS_ASSUMPTION,0.8,,valence-constrained integer fit over Mayer(>0.5) connectivity
+CH3-XYG3-force,M3_rdkit_determinebonds,[H].[H][C][H],[CH2].[H],CH3,0,2,True,True,True,True,False,False,False,False,FAIL,0.15,reference_mismatch,rdDetermineBonds from FChk XYZ; allowChargedFragments=closed-shell
+CH3-XYG3-force,M4_fchk_ibond_rbond,[H].[H].[H][C],[CH].[H].[H],CH3,0,2,True,True,True,True,False,False,False,False,FAIL,0.15,reference_mismatch,"FChk IBond/RBond formal connectivity+orders (provenance, not electronic); INCOMPLETE/degenerate connectivity table"
+CH3-XYG3-force,M6_consensus,,,CH3,0,2,False,False,False,False,False,,,False,FAIL,0.0,no_consensus,fewer than 2 independent routes agree
+CH3-XYGJOS-force,M1_corrected_mayer_single_t0.30,[H][C]([H])[H],[CH3],CH3,0,2,True,True,True,True,True,True,True,False,PASS_ASSUMPTION,0.8,,corrected total+spin Mayer; all single; radicals by valence deficit
+CH3-XYGJOS-force,M1_corrected_mayer_single_t0.50,[H][C]([H])[H],[CH3],CH3,0,2,True,True,True,True,True,True,True,False,PASS_ASSUMPTION,0.8,,corrected total+spin Mayer; all single; radicals by valence deficit
+CH3-XYGJOS-force,M1_corrected_mayer_single_t0.70,[H][C]([H])[H],[CH3],CH3,0,2,True,True,True,True,True,True,True,False,PASS_ASSUMPTION,0.8,,corrected total+spin Mayer; all single; radicals by valence deficit
+CH3-XYGJOS-force,M2_mayer_formal_fit,[H][C]([H])[H],[CH3],CH3,0,2,True,True,True,True,True,True,True,False,PASS_ASSUMPTION,0.8,,valence-constrained integer fit over Mayer(>0.5) connectivity
+CH3-XYGJOS-force,M3_rdkit_determinebonds,[H].[H][C][H],[CH2].[H],CH3,0,2,True,True,True,True,False,False,False,False,FAIL,0.15,reference_mismatch,rdDetermineBonds from FChk XYZ; allowChargedFragments=closed-shell
+CH3-XYGJOS-force,M4_fchk_ibond_rbond,[H].[H].[H][C],[CH].[H].[H],CH3,0,2,True,True,True,True,False,False,False,False,FAIL,0.15,reference_mismatch,"FChk IBond/RBond formal connectivity+orders (provenance, not electronic); INCOMPLETE/degenerate connectivity table"
+CH3-XYGJOS-force,M6_consensus,,,CH3,0,2,False,False,False,False,False,,,False,FAIL,0.0,no_consensus,fewer than 2 independent routes agree
+H2O2-B2PLYP-freq,M1_corrected_mayer_single_t0.30,[H]OO[H],OO,H2O2,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,corrected total+spin Mayer; all single; radicals by valence deficit
+H2O2-B2PLYP-freq,M1_corrected_mayer_single_t0.50,[H]OO[H],OO,H2O2,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,corrected total+spin Mayer; all single; radicals by valence deficit
+H2O2-B2PLYP-freq,M1_corrected_mayer_single_t0.70,[H].[H]O[O],[H].[O]O,H2O2,0,1,True,True,True,True,False,False,False,False,FAIL,0.15,reference_mismatch,corrected total+spin Mayer; all single; radicals by valence deficit
+H2O2-B2PLYP-freq,M2_mayer_formal_fit,[H]OO[H],OO,H2O2,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,valence-constrained integer fit over Mayer(>0.5) connectivity
+H2O2-B2PLYP-freq,M3_rdkit_determinebonds,[H]OO[H],OO,H2O2,0,1,True,True,True,True,True,True,True,True,PASS_FULL,0.95,,rdDetermineBonds from FChk XYZ; allowChargedFragments=closed-shell
+H2O2-B2PLYP-freq,M4_fchk_ibond_rbond,[H]OO[H],OO,H2O2,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,"FChk IBond/RBond formal connectivity+orders (provenance, not electronic)"
+H2O2-B2PLYP-freq,M6_consensus,[H]OO[H],OO,H2O2,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,3 independent routes agree on OO
+H2O2-B3LYP-freq,M1_corrected_mayer_single_t0.30,[H]OO[H],OO,H2O2,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,corrected total+spin Mayer; all single; radicals by valence deficit
+H2O2-B3LYP-freq,M1_corrected_mayer_single_t0.50,[H]OO[H],OO,H2O2,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,corrected total+spin Mayer; all single; radicals by valence deficit
+H2O2-B3LYP-freq,M1_corrected_mayer_single_t0.70,[H].[H]O[O],[H].[O]O,H2O2,0,1,True,True,True,True,False,False,False,False,FAIL,0.15,reference_mismatch,corrected total+spin Mayer; all single; radicals by valence deficit
+H2O2-B3LYP-freq,M2_mayer_formal_fit,[H]OO[H],OO,H2O2,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,valence-constrained integer fit over Mayer(>0.5) connectivity
+H2O2-B3LYP-freq,M3_rdkit_determinebonds,[H]OO[H],OO,H2O2,0,1,True,True,True,True,True,True,True,True,PASS_FULL,0.95,,rdDetermineBonds from FChk XYZ; allowChargedFragments=closed-shell
+H2O2-B3LYP-freq,M4_fchk_ibond_rbond,[H]OO[H],OO,H2O2,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,"FChk IBond/RBond formal connectivity+orders (provenance, not electronic)"
+H2O2-B3LYP-freq,M6_consensus,[H]OO[H],OO,H2O2,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,3 independent routes agree on OO
+H2O2-HF-freq,M1_corrected_mayer_single_t0.30,[H]OO[H],OO,H2O2,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,corrected total+spin Mayer; all single; radicals by valence deficit
+H2O2-HF-freq,M1_corrected_mayer_single_t0.50,[H]OO[H],OO,H2O2,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,corrected total+spin Mayer; all single; radicals by valence deficit
+H2O2-HF-freq,M1_corrected_mayer_single_t0.70,[H].[H]O[O],[H].[O]O,H2O2,0,1,True,True,True,True,False,False,False,False,FAIL,0.15,reference_mismatch,corrected total+spin Mayer; all single; radicals by valence deficit
+H2O2-HF-freq,M2_mayer_formal_fit,[H]OO[H],OO,H2O2,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,valence-constrained integer fit over Mayer(>0.5) connectivity
+H2O2-HF-freq,M3_rdkit_determinebonds,[H]OO[H],OO,H2O2,0,1,True,True,True,True,True,True,True,True,PASS_FULL,0.95,,rdDetermineBonds from FChk XYZ; allowChargedFragments=closed-shell
+H2O2-HF-freq,M4_fchk_ibond_rbond,[H]OO[H],OO,H2O2,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,"FChk IBond/RBond formal connectivity+orders (provenance, not electronic)"
+H2O2-HF-freq,M6_consensus,[H]OO[H],OO,H2O2,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,3 independent routes agree on OO
+H2O2-MP2-freq,M1_corrected_mayer_single_t0.30,[H]OO[H],OO,H2O2,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,corrected total+spin Mayer; all single; radicals by valence deficit
+H2O2-MP2-freq,M1_corrected_mayer_single_t0.50,[H]OO[H],OO,H2O2,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,corrected total+spin Mayer; all single; radicals by valence deficit
+H2O2-MP2-freq,M1_corrected_mayer_single_t0.70,[H].[H]O[O],[H].[O]O,H2O2,0,1,True,True,True,True,False,False,False,False,FAIL,0.15,reference_mismatch,corrected total+spin Mayer; all single; radicals by valence deficit
+H2O2-MP2-freq,M2_mayer_formal_fit,[H]OO[H],OO,H2O2,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,valence-constrained integer fit over Mayer(>0.5) connectivity
+H2O2-MP2-freq,M3_rdkit_determinebonds,[H]OO[H],OO,H2O2,0,1,True,True,True,True,True,True,True,True,PASS_FULL,0.95,,rdDetermineBonds from FChk XYZ; allowChargedFragments=closed-shell
+H2O2-MP2-freq,M4_fchk_ibond_rbond,[H]OO[H],OO,H2O2,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,"FChk IBond/RBond formal connectivity+orders (provenance, not electronic)"
+H2O2-MP2-freq,M6_consensus,[H]OO[H],OO,H2O2,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,3 independent routes agree on OO
+H2O2-XYG3-force,M1_corrected_mayer_single_t0.30,[H]OO[H],OO,H2O2,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,corrected total+spin Mayer; all single; radicals by valence deficit
+H2O2-XYG3-force,M1_corrected_mayer_single_t0.50,[H]OO[H],OO,H2O2,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,corrected total+spin Mayer; all single; radicals by valence deficit
+H2O2-XYG3-force,M1_corrected_mayer_single_t0.70,[H].[H]O[O],[H].[O]O,H2O2,0,1,True,True,True,True,False,False,False,False,FAIL,0.15,reference_mismatch,corrected total+spin Mayer; all single; radicals by valence deficit
+H2O2-XYG3-force,M2_mayer_formal_fit,[H]OO[H],OO,H2O2,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,valence-constrained integer fit over Mayer(>0.5) connectivity
+H2O2-XYG3-force,M3_rdkit_determinebonds,[H]OO[H],OO,H2O2,0,1,True,True,True,True,True,True,True,True,PASS_FULL,0.95,,rdDetermineBonds from FChk XYZ; allowChargedFragments=closed-shell
+H2O2-XYG3-force,M4_fchk_ibond_rbond,[H]OO[H],OO,H2O2,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,"FChk IBond/RBond formal connectivity+orders (provenance, not electronic)"
+H2O2-XYG3-force,M6_consensus,[H]OO[H],OO,H2O2,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,3 independent routes agree on OO
+H2O2-XYGJOS-force,M1_corrected_mayer_single_t0.30,[H]OO[H],OO,H2O2,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,corrected total+spin Mayer; all single; radicals by valence deficit
+H2O2-XYGJOS-force,M1_corrected_mayer_single_t0.50,[H]OO[H],OO,H2O2,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,corrected total+spin Mayer; all single; radicals by valence deficit
+H2O2-XYGJOS-force,M1_corrected_mayer_single_t0.70,[H].[H]O[O],[H].[O]O,H2O2,0,1,True,True,True,True,False,False,False,False,FAIL,0.15,reference_mismatch,corrected total+spin Mayer; all single; radicals by valence deficit
+H2O2-XYGJOS-force,M2_mayer_formal_fit,[H]OO[H],OO,H2O2,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,valence-constrained integer fit over Mayer(>0.5) connectivity
+H2O2-XYGJOS-force,M3_rdkit_determinebonds,[H]OO[H],OO,H2O2,0,1,True,True,True,True,True,True,True,True,PASS_FULL,0.95,,rdDetermineBonds from FChk XYZ; allowChargedFragments=closed-shell
+H2O2-XYGJOS-force,M4_fchk_ibond_rbond,[H]OO[H],OO,H2O2,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,"FChk IBond/RBond formal connectivity+orders (provenance, not electronic)"
+H2O2-XYGJOS-force,M6_consensus,[H]OO[H],OO,H2O2,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,3 independent routes agree on OO
+NH3-B2PLYP-freq,M1_corrected_mayer_single_t0.30,[H]N([H])[H],N,H3N,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,corrected total+spin Mayer; all single; radicals by valence deficit
+NH3-B2PLYP-freq,M1_corrected_mayer_single_t0.50,[H]N([H])[H],N,H3N,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,corrected total+spin Mayer; all single; radicals by valence deficit
+NH3-B2PLYP-freq,M1_corrected_mayer_single_t0.70,[H]N([H])[H],N,H3N,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,corrected total+spin Mayer; all single; radicals by valence deficit
+NH3-B2PLYP-freq,M2_mayer_formal_fit,[H]N([H])[H],N,H3N,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,valence-constrained integer fit over Mayer(>0.5) connectivity
+NH3-B2PLYP-freq,M3_rdkit_determinebonds,[H]N([H])[H],N,H3N,0,1,True,True,True,True,True,True,True,True,PASS_FULL,0.95,,rdDetermineBonds from FChk XYZ; allowChargedFragments=closed-shell
+NH3-B2PLYP-freq,M4_fchk_ibond_rbond,[H]N([H])[H],N,H3N,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,"FChk IBond/RBond formal connectivity+orders (provenance, not electronic)"
+NH3-B2PLYP-freq,M6_consensus,[H]N([H])[H],N,H3N,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,3 independent routes agree on N
+NH3-B3LYP-freq,M1_corrected_mayer_single_t0.30,[H]N([H])[H],N,H3N,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,corrected total+spin Mayer; all single; radicals by valence deficit
+NH3-B3LYP-freq,M1_corrected_mayer_single_t0.50,[H]N([H])[H],N,H3N,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,corrected total+spin Mayer; all single; radicals by valence deficit
+NH3-B3LYP-freq,M1_corrected_mayer_single_t0.70,[H]N([H])[H],N,H3N,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,corrected total+spin Mayer; all single; radicals by valence deficit
+NH3-B3LYP-freq,M2_mayer_formal_fit,[H]N([H])[H],N,H3N,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,valence-constrained integer fit over Mayer(>0.5) connectivity
+NH3-B3LYP-freq,M3_rdkit_determinebonds,[H]N([H])[H],N,H3N,0,1,True,True,True,True,True,True,True,True,PASS_FULL,0.95,,rdDetermineBonds from FChk XYZ; allowChargedFragments=closed-shell
+NH3-B3LYP-freq,M4_fchk_ibond_rbond,[H]N([H])[H],N,H3N,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,"FChk IBond/RBond formal connectivity+orders (provenance, not electronic)"
+NH3-B3LYP-freq,M6_consensus,[H]N([H])[H],N,H3N,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,3 independent routes agree on N
+NH3-HF-freq,M1_corrected_mayer_single_t0.30,[H]N([H])[H],N,H3N,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,corrected total+spin Mayer; all single; radicals by valence deficit
+NH3-HF-freq,M1_corrected_mayer_single_t0.50,[H]N([H])[H],N,H3N,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,corrected total+spin Mayer; all single; radicals by valence deficit
+NH3-HF-freq,M1_corrected_mayer_single_t0.70,[H]N([H])[H],N,H3N,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,corrected total+spin Mayer; all single; radicals by valence deficit
+NH3-HF-freq,M2_mayer_formal_fit,[H]N([H])[H],N,H3N,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,valence-constrained integer fit over Mayer(>0.5) connectivity
+NH3-HF-freq,M3_rdkit_determinebonds,[H]N([H])[H],N,H3N,0,1,True,True,True,True,True,True,True,True,PASS_FULL,0.95,,rdDetermineBonds from FChk XYZ; allowChargedFragments=closed-shell
+NH3-HF-freq,M4_fchk_ibond_rbond,[H]N([H])[H],N,H3N,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,"FChk IBond/RBond formal connectivity+orders (provenance, not electronic)"
+NH3-HF-freq,M6_consensus,[H]N([H])[H],N,H3N,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,3 independent routes agree on N
+NH3-MP2-freq,M1_corrected_mayer_single_t0.30,[H]N([H])[H],N,H3N,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,corrected total+spin Mayer; all single; radicals by valence deficit
+NH3-MP2-freq,M1_corrected_mayer_single_t0.50,[H]N([H])[H],N,H3N,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,corrected total+spin Mayer; all single; radicals by valence deficit
+NH3-MP2-freq,M1_corrected_mayer_single_t0.70,[H]N([H])[H],N,H3N,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,corrected total+spin Mayer; all single; radicals by valence deficit
+NH3-MP2-freq,M2_mayer_formal_fit,[H]N([H])[H],N,H3N,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,valence-constrained integer fit over Mayer(>0.5) connectivity
+NH3-MP2-freq,M3_rdkit_determinebonds,[H]N([H])[H],N,H3N,0,1,True,True,True,True,True,True,True,True,PASS_FULL,0.95,,rdDetermineBonds from FChk XYZ; allowChargedFragments=closed-shell
+NH3-MP2-freq,M4_fchk_ibond_rbond,[H]N([H])[H],N,H3N,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,"FChk IBond/RBond formal connectivity+orders (provenance, not electronic)"
+NH3-MP2-freq,M6_consensus,[H]N([H])[H],N,H3N,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,3 independent routes agree on N
+NH3-XYG3-freq,M1_corrected_mayer_single_t0.30,[H]N([H])[H],N,H3N,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,corrected total+spin Mayer; all single; radicals by valence deficit
+NH3-XYG3-freq,M1_corrected_mayer_single_t0.50,[H]N([H])[H],N,H3N,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,corrected total+spin Mayer; all single; radicals by valence deficit
+NH3-XYG3-freq,M1_corrected_mayer_single_t0.70,[H]N([H])[H],N,H3N,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,corrected total+spin Mayer; all single; radicals by valence deficit
+NH3-XYG3-freq,M2_mayer_formal_fit,[H]N([H])[H],N,H3N,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,valence-constrained integer fit over Mayer(>0.5) connectivity
+NH3-XYG3-freq,M3_rdkit_determinebonds,[H]N([H])[H],N,H3N,0,1,True,True,True,True,True,True,True,True,PASS_FULL,0.95,,rdDetermineBonds from FChk XYZ; allowChargedFragments=closed-shell
+NH3-XYG3-freq,M4_fchk_ibond_rbond,[H]N([H])[H],N,H3N,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,"FChk IBond/RBond formal connectivity+orders (provenance, not electronic)"
+NH3-XYG3-freq,M6_consensus,[H]N([H])[H],N,H3N,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,3 independent routes agree on N
+NH3-XYGJOS-freq,M1_corrected_mayer_single_t0.30,[H]N([H])[H],N,H3N,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,corrected total+spin Mayer; all single; radicals by valence deficit
+NH3-XYGJOS-freq,M1_corrected_mayer_single_t0.50,[H]N([H])[H],N,H3N,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,corrected total+spin Mayer; all single; radicals by valence deficit
+NH3-XYGJOS-freq,M1_corrected_mayer_single_t0.70,[H]N([H])[H],N,H3N,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,corrected total+spin Mayer; all single; radicals by valence deficit
+NH3-XYGJOS-freq,M2_mayer_formal_fit,[H]N([H])[H],N,H3N,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,valence-constrained integer fit over Mayer(>0.5) connectivity
+NH3-XYGJOS-freq,M3_rdkit_determinebonds,[H]N([H])[H],N,H3N,0,1,True,True,True,True,True,True,True,True,PASS_FULL,0.95,,rdDetermineBonds from FChk XYZ; allowChargedFragments=closed-shell
+NH3-XYGJOS-freq,M4_fchk_ibond_rbond,[H]N([H])[H],N,H3N,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,"FChk IBond/RBond formal connectivity+orders (provenance, not electronic)"
+NH3-XYGJOS-freq,M6_consensus,[H]N([H])[H],N,H3N,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,3 independent routes agree on N
+methane-gaussian_avogadro,M1_corrected_mayer_single_t0.30,[H]C([H])([H])[H],C,CH4,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,corrected total+spin Mayer; all single; radicals by valence deficit
+methane-gaussian_avogadro,M1_corrected_mayer_single_t0.50,[H]C([H])([H])[H],C,CH4,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,corrected total+spin Mayer; all single; radicals by valence deficit
+methane-gaussian_avogadro,M1_corrected_mayer_single_t0.70,[H]C([H])([H])[H],C,CH4,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,corrected total+spin Mayer; all single; radicals by valence deficit
+methane-gaussian_avogadro,M2_mayer_formal_fit,[H]C([H])([H])[H],C,CH4,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,valence-constrained integer fit over Mayer(>0.5) connectivity
+methane-gaussian_avogadro,M3_rdkit_determinebonds,[H]C([H])([H])[H],C,CH4,0,1,True,True,True,True,True,True,True,True,PASS_FULL,0.95,,rdDetermineBonds from FChk XYZ; allowChargedFragments=closed-shell
+methane-gaussian_avogadro,M4_fchk_ibond_rbond,[H]C([H])([H])[H],C,CH4,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,"FChk IBond/RBond formal connectivity+orders (provenance, not electronic)"
+methane-gaussian_avogadro,M6_consensus,[H]C([H])([H])[H],C,CH4,0,1,True,True,True,True,True,True,True,True,PASS_ASSUMPTION,0.8,,3 independent routes agree on C

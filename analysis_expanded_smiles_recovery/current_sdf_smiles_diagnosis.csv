@@ -1,0 +1,58 @@
+molecule_id,view,exists,loads,sanitizes,canonical_smiles,formula,charge,n_radicals,n_fragments,classification,note
+CH3-B2PLYP-freq,before,True,True,True,[C].[H].[H].[H],CH3,0,7,4,visualization_only,no bonds; atoms-only view
+CH3-B2PLYP-freq,stage1,True,True,True,[CH].[H].[H],CH3,0,5,3,invalid_for_smiles,disconnected fragments
+CH3-B2PLYP-freq,after,True,True,True,[CH2].[H],CH3,0,3,2,invalid_for_smiles,disconnected fragments
+CH3-B3LYP-freq,before,True,True,True,[C].[H].[H].[H],CH3,0,7,4,visualization_only,no bonds; atoms-only view
+CH3-B3LYP-freq,stage1,True,True,True,[CH].[H].[H],CH3,0,5,3,invalid_for_smiles,disconnected fragments
+CH3-B3LYP-freq,after,True,True,True,[CH3],CH3,0,1,1,usable_as_smiles_input,
+CH3-HF-freq,before,True,True,True,[C].[H].[H].[H],CH3,0,7,4,visualization_only,no bonds; atoms-only view
+CH3-HF-freq,stage1,True,True,True,[CH].[H].[H],CH3,0,5,3,invalid_for_smiles,disconnected fragments
+CH3-HF-freq,after,True,True,True,[CH2].[H],CH3,0,3,2,invalid_for_smiles,disconnected fragments
+CH3-MP2-freq,before,True,True,True,[C].[H].[H].[H],CH3,0,7,4,visualization_only,no bonds; atoms-only view
+CH3-MP2-freq,stage1,True,True,True,[CH].[H].[H],CH3,0,5,3,invalid_for_smiles,disconnected fragments
+CH3-MP2-freq,after,True,True,True,[CH2].[H],CH3,0,3,2,invalid_for_smiles,disconnected fragments
+CH3-XYG3-force,before,True,True,True,[C].[H].[H].[H],CH3,0,7,4,visualization_only,no bonds; atoms-only view
+CH3-XYG3-force,stage1,True,True,True,[CH].[H].[H],CH3,0,5,3,invalid_for_smiles,disconnected fragments
+CH3-XYG3-force,after,True,True,True,[CH3],CH3,0,1,1,usable_as_smiles_input,
+CH3-XYGJOS-force,before,True,True,True,[C].[H].[H].[H],CH3,0,7,4,visualization_only,no bonds; atoms-only view
+CH3-XYGJOS-force,stage1,True,True,True,[CH].[H].[H],CH3,0,5,3,invalid_for_smiles,disconnected fragments
+CH3-XYGJOS-force,after,True,True,True,[CH3],CH3,0,1,1,usable_as_smiles_input,
+H2O2-B2PLYP-freq,before,True,True,True,[H].[H].[O].[O],H2O2,0,6,4,visualization_only,no bonds; atoms-only view
+H2O2-B2PLYP-freq,stage1,True,True,True,OO,H2O2,0,0,1,usable_as_smiles_input,
+H2O2-B2PLYP-freq,after,True,True,True,OO,H2O2,0,0,1,usable_as_smiles_input,
+H2O2-B3LYP-freq,before,True,True,True,[H].[H].[O].[O],H2O2,0,6,4,visualization_only,no bonds; atoms-only view
+H2O2-B3LYP-freq,stage1,True,True,True,OO,H2O2,0,0,1,usable_as_smiles_input,
+H2O2-B3LYP-freq,after,True,True,True,OO,H2O2,0,0,1,usable_as_smiles_input,
+H2O2-HF-freq,before,True,True,True,[H].[H].[O].[O],H2O2,0,6,4,visualization_only,no bonds; atoms-only view
+H2O2-HF-freq,stage1,True,True,True,OO,H2O2,0,0,1,usable_as_smiles_input,
+H2O2-HF-freq,after,True,True,True,OO,H2O2,0,0,1,usable_as_smiles_input,
+H2O2-MP2-freq,before,True,True,True,[H].[H].[O].[O],H2O2,0,6,4,visualization_only,no bonds; atoms-only view
+H2O2-MP2-freq,stage1,True,True,True,OO,H2O2,0,0,1,usable_as_smiles_input,
+H2O2-MP2-freq,after,True,True,True,OO,H2O2,0,0,1,usable_as_smiles_input,
+H2O2-XYG3-force,before,True,True,True,[H].[H].[O].[O],H2O2,0,6,4,visualization_only,no bonds; atoms-only view
+H2O2-XYG3-force,stage1,True,True,True,OO,H2O2,0,0,1,usable_as_smiles_input,
+H2O2-XYG3-force,after,True,True,True,OO,H2O2,0,0,1,usable_as_smiles_input,
+H2O2-XYGJOS-force,before,True,True,True,[H].[H].[O].[O],H2O2,0,6,4,visualization_only,no bonds; atoms-only view
+H2O2-XYGJOS-force,stage1,True,True,True,OO,H2O2,0,0,1,usable_as_smiles_input,
+H2O2-XYGJOS-force,after,True,True,True,OO,H2O2,0,0,1,usable_as_smiles_input,
+NH3-B2PLYP-freq,before,True,True,True,[H].[H].[H].[N],H3N,0,6,4,visualization_only,no bonds; atoms-only view
+NH3-B2PLYP-freq,stage1,True,True,True,N,H3N,0,0,1,usable_as_smiles_input,
+NH3-B2PLYP-freq,after,True,True,True,N,H3N,0,0,1,usable_as_smiles_input,
+NH3-B3LYP-freq,before,True,True,True,[H].[H].[H].[N],H3N,0,6,4,visualization_only,no bonds; atoms-only view
+NH3-B3LYP-freq,stage1,True,True,True,N,H3N,0,0,1,usable_as_smiles_input,
+NH3-B3LYP-freq,after,True,True,True,N,H3N,0,0,1,usable_as_smiles_input,
+NH3-HF-freq,before,True,True,True,[H].[H].[H].[N],H3N,0,6,4,visualization_only,no bonds; atoms-only view
+NH3-HF-freq,stage1,True,True,True,N,H3N,0,0,1,usable_as_smiles_input,
+NH3-HF-freq,after,True,True,True,N,H3N,0,0,1,usable_as_smiles_input,
+NH3-MP2-freq,before,True,True,True,[H].[H].[H].[N],H3N,0,6,4,visualization_only,no bonds; atoms-only view
+NH3-MP2-freq,stage1,True,True,True,N,H3N,0,0,1,usable_as_smiles_input,
+NH3-MP2-freq,after,True,True,True,N,H3N,0,0,1,usable_as_smiles_input,
+NH3-XYG3-freq,before,True,True,True,[H].[H].[H].[N],H3N,0,6,4,visualization_only,no bonds; atoms-only view
+NH3-XYG3-freq,stage1,True,True,True,N,H3N,0,0,1,usable_as_smiles_input,
+NH3-XYG3-freq,after,True,True,True,N,H3N,0,0,1,usable_as_smiles_input,
+NH3-XYGJOS-freq,before,True,True,True,[H].[H].[H].[N],H3N,0,6,4,visualization_only,no bonds; atoms-only view
+NH3-XYGJOS-freq,stage1,True,True,True,N,H3N,0,0,1,usable_as_smiles_input,
+NH3-XYGJOS-freq,after,True,True,True,N,H3N,0,0,1,usable_as_smiles_input,
+methane-gaussian_avogadro,before,True,True,True,[C].[H].[H].[H].[H],CH4,0,8,5,visualization_only,no bonds; atoms-only view
+methane-gaussian_avogadro,stage1,True,True,True,C,CH4,0,0,1,usable_as_smiles_input,
+methane-gaussian_avogadro,after,True,True,True,C,CH4,0,0,1,usable_as_smiles_input,

@@ -1,0 +1,20 @@
+molecule_id,reference_smiles,formula,charge,radical_electrons,expected_bond_count,expected_formal_orders,inference_source
+CH3-B2PLYP-freq,[CH3],CH3,0,1,3,1;1;1,unambiguous filename
+CH3-B3LYP-freq,[CH3],CH3,0,1,3,1;1;1,unambiguous filename
+CH3-HF-freq,[CH3],CH3,0,1,3,1;1;1,unambiguous filename
+CH3-MP2-freq,[CH3],CH3,0,1,3,1;1;1,unambiguous filename
+CH3-XYG3-force,[CH3],CH3,0,1,3,1;1;1,unambiguous filename
+CH3-XYGJOS-force,[CH3],CH3,0,1,3,1;1;1,unambiguous filename
+H2O2-B2PLYP-freq,OO,H2O2,0,0,3,1;1;1,unambiguous filename
+H2O2-B3LYP-freq,OO,H2O2,0,0,3,1;1;1,unambiguous filename
+H2O2-HF-freq,OO,H2O2,0,0,3,1;1;1,unambiguous filename
+H2O2-MP2-freq,OO,H2O2,0,0,3,1;1;1,unambiguous filename
+H2O2-XYG3-force,OO,H2O2,0,0,3,1;1;1,unambiguous filename
+H2O2-XYGJOS-force,OO,H2O2,0,0,3,1;1;1,unambiguous filename
+NH3-B2PLYP-freq,N,H3N,0,0,3,1;1;1,unambiguous filename
+NH3-B3LYP-freq,N,H3N,0,0,3,1;1;1,unambiguous filename
+NH3-HF-freq,N,H3N,0,0,3,1;1;1,unambiguous filename
+NH3-MP2-freq,N,H3N,0,0,3,1;1;1,unambiguous filename
+NH3-XYG3-freq,N,H3N,0,0,3,1;1;1,unambiguous filename
+NH3-XYGJOS-freq,N,H3N,0,0,3,1;1;1,unambiguous filename
+methane-gaussian_avogadro,C,CH4,0,0,4,1;1;1;1,unambiguous filename

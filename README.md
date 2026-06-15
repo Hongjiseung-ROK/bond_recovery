@@ -53,6 +53,33 @@ Mayer_AB = sum_{mu in A, nu in B} (P S)_{mu nu} (P S)_{nu mu}
 
 For unrestricted files with spin density, alpha and beta contributions are summed.
 
+## SMILES Recovery Investigation
+
+Two follow-up studies evaluate whether the FChk-derived bond data can be turned
+into chemically valid **SMILES**, and search for the best method to do so.
+
+- [`analysis_deep_smiles_recovery/`](analysis_deep_smiles_recovery/README.md) —
+  first-principles re-investigation. Documents two findings that changed the
+  picture: (1) the production open-shell **Mayer index is a factor of 2 too
+  small** (an α/β convention bug; the standard form is
+  `B = Σ[(DS)(DS)+(PˢS)(PˢS)]`), and (2) FChk already carries an `IBond`/`RBond`
+  formal connectivity+order table. It also shows the bundled **CH3 geometries are
+  synthetic** (C–H = 1.000/1.500/2.000 Å).
+- [`analysis_expanded_smiles_recovery/`](analysis_expanded_smiles_recovery/README.md) —
+  data-driven method search. The best method found is a **valence + multiplicity
+  constrained graph search** that recovers **all 19 molecules** (13 PASS_FULL
+  closed-shell + 6 PASS_ASSUMPTION radicals), beating RDKit `rdDetermineBonds`
+  (13/19, fails every radical) and any single Mayer threshold.
+
+Key conclusion: **no single Mayer threshold is sufficient** — a stretched real
+bond (corrected Mayer ≈0.18) and a weak non-bond (≈0.12) overlap in magnitude, so
+only valence/multiplicity constraints separate them. SMILES recovery is
+deterministic for neutral closed-shell single-bonded molecules with physical
+geometry, and possible with a labeled radical-placement assumption for small
+known-multiplicity radicals. Mayer bond order is never equated with formal bond
+order. See the per-directory reports for full evidence and the recommended code
+fix (correct the factor-2 Mayer bug, then regenerate `outputs/`).
+
 ## Quick Start
 
 ```bash

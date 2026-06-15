@@ -1,0 +1,20 @@
+molecule_id,formula,charge,multiplicity,best_method,best_smiles,decision_label,is_recovery_deterministic,required_extra_assumptions,unresolved_ambiguities,reference_smiles
+CH3-B2PLYP-freq,CH3,0,2,E_graph_search,[CH3],PASS_ASSUMPTION,near,radical placement by valence deficit,radical site (count from multiplicity only),[CH3]
+CH3-B3LYP-freq,CH3,0,2,E_graph_search,[CH3],PASS_ASSUMPTION,near,radical placement by valence deficit,radical site (count from multiplicity only),[CH3]
+CH3-HF-freq,CH3,0,2,E_graph_search,[CH3],PASS_ASSUMPTION,near,radical placement by valence deficit,radical site (count from multiplicity only),[CH3]
+CH3-MP2-freq,CH3,0,2,E_graph_search,[CH3],PASS_ASSUMPTION,near,radical placement by valence deficit,radical site (count from multiplicity only),[CH3]
+CH3-XYG3-force,CH3,0,2,E_graph_search,[CH3],PASS_ASSUMPTION,near,radical placement by valence deficit,radical site (count from multiplicity only),[CH3]
+CH3-XYGJOS-force,CH3,0,2,E_graph_search,[CH3],PASS_ASSUMPTION,near,radical placement by valence deficit,radical site (count from multiplicity only),[CH3]
+H2O2-B2PLYP-freq,H2O2,0,1,E_graph_search,OO,PASS_FULL,yes,none,none,OO
+H2O2-B3LYP-freq,H2O2,0,1,E_graph_search,OO,PASS_FULL,yes,none,none,OO
+H2O2-HF-freq,H2O2,0,1,E_graph_search,OO,PASS_FULL,yes,none,none,OO
+H2O2-MP2-freq,H2O2,0,1,E_graph_search,OO,PASS_FULL,yes,none,none,OO
+H2O2-XYG3-force,H2O2,0,1,E_graph_search,OO,PASS_FULL,yes,none,none,OO
+H2O2-XYGJOS-force,H2O2,0,1,E_graph_search,OO,PASS_FULL,yes,none,none,OO
+NH3-B2PLYP-freq,H3N,0,1,E_graph_search,N,PASS_FULL,yes,none,none,N
+NH3-B3LYP-freq,H3N,0,1,E_graph_search,N,PASS_FULL,yes,none,none,N
+NH3-HF-freq,H3N,0,1,E_graph_search,N,PASS_FULL,yes,none,none,N
+NH3-MP2-freq,H3N,0,1,E_graph_search,N,PASS_FULL,yes,none,none,N
+NH3-XYG3-freq,H3N,0,1,E_graph_search,N,PASS_FULL,yes,none,none,N
+NH3-XYGJOS-freq,H3N,0,1,E_graph_search,N,PASS_FULL,yes,none,none,N
+methane-gaussian_avogadro,CH4,0,1,E_graph_search,C,PASS_FULL,yes,none,none,C
