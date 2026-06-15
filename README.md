@@ -1,6 +1,6 @@
 # Bond Recovery
 
-Recover electronic atom-pair bond information from Gaussian formatted checkpoint (`.fchk`) files and render RDKit PNG snapshots of the molecule before and after recovery.
+Recover electronic atom-pair bond information from Gaussian formatted checkpoint (`.fchk`) files and render publication-style 3D PNG snapshots of the molecule before and after recovery.
 
 ## What This Repo Does
 
@@ -8,9 +8,11 @@ For each FChk file, the workflow builds three RDKit molecule views from the same
 
 1. **Before**: atoms only, no bonds.
 2. **Stage 1**: geometry-baseline bonds from covalent radii and distance.
-3. **After**: electronic bonds recovered from Mayer bond order.
+3. **After**: electronic bonds recovered from Mayer bond order and drawn in Lewis-style atom-pair notation.
 
 The after-view adds a bond when `Mayer bond order > 0.30`. Stronger normal-bond candidates are counted separately at `Mayer > 0.70`.
+
+The PNG figures use a fixed third-person perspective view of the FChk 3D conformer, depth-sorted shaded atoms, and bond width proportional to the recovered Mayer bond order. They are intended as static figure assets, not flat 2D structure diagrams.
 
 ## Example Visualizations
 
@@ -68,7 +70,7 @@ outputs/sdf/*_views.sdf
 outputs/README_assets/*.png
 ```
 
-No HTML report is generated. The visual output is PNG.
+No HTML report is generated. The visual output is PNG at 300 DPI metadata.
 
 ## Expected Results
 
@@ -90,7 +92,7 @@ bond_recovery/
   data/raw_fchk/             bundled public FChk examples
   outputs/                   generated CSV, SDF, and PNG outputs
   scripts/run_example.sh     one-command example run
-  src/bond_recovery/         parser, recovery, RDKit PNG rendering, CLI
+  src/bond_recovery/         parser, recovery, 3D PNG rendering, CLI
   tests/                     parser and RDKit molecule tests
 ```
 
@@ -98,6 +100,6 @@ bond_recovery/
 
 - Stage 1 geometry bonds are heuristic only.
 - Stage 2 is the electronic density-based recovery result.
-- PNG views are static 2D projections of RDKit molecules with FChk 3D conformer coordinates.
+- PNG views are perspective renderings of RDKit molecules with FChk 3D conformer coordinates.
+- Atom labels and recovered atom-pair bonds provide a Lewis-style reading of the recovered connectivity.
 - The SDF files preserve the before/stage1/after RDKit molecules with 3D conformers.
-

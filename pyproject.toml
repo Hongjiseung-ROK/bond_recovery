@@ -11,6 +11,7 @@ requires-python = ">=3.10"
 dependencies = [
   "numpy",
   "pandas",
+  "pillow",
   "rdkit",
   "pyscf",
 ]
@@ -20,4 +21,3 @@ bond-recovery = "bond_recovery.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
-
