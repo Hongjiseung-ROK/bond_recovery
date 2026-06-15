@@ -1,0 +1,20 @@
+molecule_id,inferred_reference_smiles,canonical_reference_smiles,inference_source,confidence,notes
+CH3-B2PLYP-freq,[CH3],[CH3],filename identifies methyl radical and FChk multiplicity is 2,0.95,radical location inferred from formula
+CH3-B3LYP-freq,[CH3],[CH3],filename identifies methyl radical and FChk multiplicity is 2,0.95,radical location inferred from formula
+CH3-HF-freq,[CH3],[CH3],filename identifies methyl radical and FChk multiplicity is 2,0.95,radical location inferred from formula
+CH3-MP2-freq,[CH3],[CH3],filename identifies methyl radical and FChk multiplicity is 2,0.95,radical location inferred from formula
+CH3-XYG3-force,[CH3],[CH3],filename identifies methyl radical and FChk multiplicity is 2,0.95,radical location inferred from formula
+CH3-XYGJOS-force,[CH3],[CH3],filename identifies methyl radical and FChk multiplicity is 2,0.95,radical location inferred from formula
+H2O2-B2PLYP-freq,OO,OO,filename identifies hydrogen peroxide,1.0,closed-shell hydrogen peroxide
+H2O2-B3LYP-freq,OO,OO,filename identifies hydrogen peroxide,1.0,closed-shell hydrogen peroxide
+H2O2-HF-freq,OO,OO,filename identifies hydrogen peroxide,1.0,closed-shell hydrogen peroxide
+H2O2-MP2-freq,OO,OO,filename identifies hydrogen peroxide,1.0,closed-shell hydrogen peroxide
+H2O2-XYG3-force,OO,OO,filename identifies hydrogen peroxide,1.0,closed-shell hydrogen peroxide
+H2O2-XYGJOS-force,OO,OO,filename identifies hydrogen peroxide,1.0,closed-shell hydrogen peroxide
+NH3-B2PLYP-freq,N,N,filename identifies ammonia,1.0,closed-shell ammonia
+NH3-B3LYP-freq,N,N,filename identifies ammonia,1.0,closed-shell ammonia
+NH3-HF-freq,N,N,filename identifies ammonia,1.0,closed-shell ammonia
+NH3-MP2-freq,N,N,filename identifies ammonia,1.0,closed-shell ammonia
+NH3-XYG3-freq,N,N,filename identifies ammonia,1.0,closed-shell ammonia
+NH3-XYGJOS-freq,N,N,filename identifies ammonia,1.0,closed-shell ammonia
+methane-gaussian_avogadro,C,C,filename identifies methane,1.0,closed-shell methane
